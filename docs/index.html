@@ -1,0 +1,2045 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LootRush · Recargas Gamer al Instante en Colombia (COP)</title>
+  <meta name="description" content="Recarga Free Fire, Roblox, Mobile Legends, Blood Strike, PUBG Mobile, Marvel Rivals, Wild Rift, Valorant y League of Legends en Colombia (COP). Paga con Nequi, Bancolombia, Llave Bre-B o Binance Pay.">
+  <meta name="theme-color" content="#080f19">
+  <link rel="canonical" href="https://fuglion.github.io/lootrush/">
+
+  <!-- Open Graph / WhatsApp y redes -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:site_name" content="LootRush">
+  <meta property="og:url" content="https://fuglion.github.io/lootrush/">
+  <meta property="og:title" content="LootRush · Recargas Digitales Gamer en Colombia">
+  <meta property="og:description" content="Elige tu juego y paquete en COP, paga con Nequi, Bancolombia, Llave Bre-B o Binance Pay y recibe tu recarga o código PIN oficial al instante.">
+  <meta property="og:image" content="https://fuglion.github.io/lootrush/assets/logo-lootrush.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Store",
+    "name": "LootRush",
+    "alternateName": "@LootRush",
+    "url": "https://fuglion.github.io/lootrush/",
+    "logo": "https://fuglion.github.io/lootrush/assets/logo-lootrush.png",
+    "description": "Tienda colombiana de recargas digitales gamer en COP para Free Fire, Roblox, Mobile Legends, Blood Strike, PUBG Mobile, Marvel Rivals, Wild Rift, Valorant y League of Legends.",
+    "areaServed": "CO",
+    "currenciesAccepted": "COP"
+  }
+  </script>
+
+  <link rel="icon" type="image/png" href="assets/favicon.png?v=5">
+
+  <!-- Google Fonts con fallback local en styles.css -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css?v=8">
+</head>
+<body
+  data-active-game="free-fire"
+  style="--game-accent: #ff6b1a; --game-accent-2: #ffb020;"
+>
+  <!-- Sprites SVG reutilizables (marca, juegos, monedas, pagos y UI) -->
+  <svg class="svg-sprites" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="grad-fox-brand" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#00d9ff"/>
+        <stop offset="50%" stop-color="#ffd24c"/>
+        <stop offset="100%" stop-color="#ff7b29"/>
+      </linearGradient>
+      <!-- Gradiente dorado exacto de BuxRush para Robux -->
+      <linearGradient id="grad-robux-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#fff099"/>
+        <stop offset="45%" stop-color="#ffd700"/>
+        <stop offset="100%" stop-color="#ff9900"/>
+      </linearGradient>
+      <!-- Gradiente Diamante Free Fire (cristal celeste brillante) -->
+      <linearGradient id="grad-ff-top" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#e8fdff"/>
+        <stop offset="55%" stop-color="#67e8f9"/>
+        <stop offset="100%" stop-color="#22d3ee"/>
+      </linearGradient>
+      <linearGradient id="grad-ff-body" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#38bdf8"/>
+        <stop offset="50%" stop-color="#0284c7"/>
+        <stop offset="100%" stop-color="#0369a1"/>
+      </linearGradient>
+      <!-- Gradiente Diamante Mobile Legends (zafiro electrico) -->
+      <linearGradient id="grad-mlbb" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#e0f2fe"/>
+        <stop offset="45%" stop-color="#38bdf8"/>
+        <stop offset="100%" stop-color="#1d4ed8"/>
+      </linearGradient>
+      <!-- Gradiente Oro Blood Strike / UC PUBG / Lattice -->
+      <linearGradient id="grad-gold-bar" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#fef08a"/>
+        <stop offset="45%" stop-color="#f59e0b"/>
+        <stop offset="100%" stop-color="#b45309"/>
+      </linearGradient>
+      <!-- Gradiente Wild Cores -->
+      <linearGradient id="grad-wc" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#a5f3fc"/>
+        <stop offset="50%" stop-color="#06b6d4"/>
+        <stop offset="100%" stop-color="#2563eb"/>
+      </linearGradient>
+      <!-- Gradiente Hextech RP -->
+      <linearGradient id="grad-rp-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#f8e3a1"/>
+        <stop offset="50%" stop-color="#c89b3c"/>
+        <stop offset="100%" stop-color="#785a28"/>
+      </linearGradient>
+      <!-- Gradiente oficial Bre-B (celeste -> menta -> verde neon) -->
+      <linearGradient id="grad-breb" x1="0%" y1="50%" x2="100%" y2="50%">
+        <stop offset="0%" stop-color="#3cc3ff"/>
+        <stop offset="50%" stop-color="#50e3b8"/>
+        <stop offset="100%" stop-color="#6df97a"/>
+      </linearGradient>
+    </defs>
+
+    <!-- Emblema fallback Zorro Gamer LootRush -->
+    <symbol id="icon-fox-emblem" viewBox="0 0 64 64">
+      <polygon points="32,3 57,17 57,47 32,61 7,47 7,17" fill="#091122" stroke="url(#grad-fox-brand)" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M18 18l8 8h12l8-8 3 16-17 18-17-18 3-16z" fill="#ff8a2b" fill-opacity="0.92" stroke="#ffd24c" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M23 33l9 13 9-13-4-3h-10l-4 3z" fill="#fff4e0"/>
+      <circle cx="26" cy="31" r="2.2" fill="#060913"/>
+      <circle cx="38" cy="31" r="2.2" fill="#060913"/>
+      <polygon points="32,37 29.5,34.5 34.5,34.5" fill="#060913"/>
+    </symbol>
+
+    <!-- Iconos de Juegos (100% vectoriales, escalables y Plug & Play) -->
+    <symbol id="icon-game-freefire" viewBox="0 0 32 32">
+      <path d="M16.5 3.5c2 4.3 6.5 6.8 6.5 13 0 5-3.4 9.5-7 11.5-3.9-2-7-6.2-7-11 0-3.2 1.6-6.2 3.8-8.2-.2 2.2.8 3.6 2 4.2-.6-3.4.3-6.6 1.7-9.5z" fill="currentColor" fill-opacity="0.22" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M16 14.5c1.5 2 2.8 3.6 2.8 6 0 2-1.2 3.6-2.8 4.5-1.6-.9-2.8-2.5-2.8-4.5 0-2.4 1.3-4 2.8-6z" fill="currentColor"/>
+    </symbol>
+
+    <symbol id="icon-game-roblox" viewBox="0 0 32 32">
+      <rect x="6" y="6" width="20" height="20" rx="3.2" transform="rotate(14 16 16)" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="2.3"/>
+      <rect x="13" y="13" width="6" height="6" rx="1" transform="rotate(14 16 16)" fill="currentColor"/>
+    </symbol>
+
+    <symbol id="icon-game-mlbb" viewBox="0 0 32 32">
+      <path d="M16 3.5L27 8.5v7.8c0 6-4.5 10.7-11 12.7-6.5-2-11-6.7-11-12.7V8.5L16 3.5z" fill="currentColor" fill-opacity="0.16" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M16 8.5l4.2 7.5L16 23.5 11.8 16 16 8.5z" fill="currentColor"/>
+    </symbol>
+
+    <symbol id="icon-game-bloodstrike" viewBox="0 0 32 32">
+      <circle cx="16" cy="16" r="10.5" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-width="2"/>
+      <circle cx="16" cy="16" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/>
+      <path d="M16 3v5M16 24v5M3 16h5M24 16h5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="icon-game-pubg" viewBox="0 0 32 32">
+      <path d="M7 17.5C7 10.8 11 6.5 16 6.5s9 4.3 9 11v4.5H7v-4.5z" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+      <rect x="9.5" y="13.5" width="13" height="4.8" rx="1.4" fill="currentColor"/>
+      <path d="M6 22h20" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="icon-game-marvel" viewBox="0 0 32 32">
+      <polygon points="16,3.5 27,10 27,22 16,28.5 5,22 5,10" fill="currentColor" fill-opacity="0.16" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M16 8.5l2.2 5.3 5.8.5-4.4 3.8 1.4 5.6-5-3-5 3 1.4-5.6-4.4-3.8 5.8-.5L16 8.5z" fill="currentColor"/>
+    </symbol>
+
+    <symbol id="icon-game-wildrift" viewBox="0 0 32 32">
+      <path d="M6 8l5.5 16h3L16 14l1.5 10h3L26 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="16" cy="7.5" r="2.2" fill="currentColor"/>
+    </symbol>
+
+    <symbol id="icon-game-valorant" viewBox="0 0 32 32">
+      <path d="M5.5 8.5L15 24h5.5L11 8.5H5.5z" fill="currentColor"/>
+      <path d="M26.5 8.5L19.5 19.5h5.2L26.5 16.5v-8z" fill="currentColor" fill-opacity="0.72"/>
+    </symbol>
+
+    <symbol id="icon-game-lol" viewBox="0 0 32 32">
+      <path d="M10.5 6.5h4.2v15.2h7.8V25.5h-12V6.5z" fill="currentColor"/>
+      <circle cx="16" cy="16" r="12" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="56 14"/>
+    </symbol>
+
+    <symbol id="icon-game-default" viewBox="0 0 32 32">
+      <rect x="4" y="9" width="24" height="14" rx="7" fill="currentColor" fill-opacity="0.16" stroke="currentColor" stroke-width="2"/>
+      <path d="M10.5 13.5v5M8 16h5" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
+      <circle cx="21" cy="14.5" r="1.4" fill="currentColor"/>
+      <circle cx="23.5" cy="17.5" r="1.4" fill="currentColor"/>
+    </symbol>
+
+    <!-- Iconos de Monedas Reales a Todo Color por Videojuego -->
+    <!-- 1. Free Fire: Diamante celeste brillante facetado -->
+    <symbol id="icon-curr-ff-diamond" viewBox="0 0 32 32">
+      <polygon points="8,5 24,5 30,12 16,28.5 2,12" fill="url(#grad-ff-body)" stroke="#a5f3fc" stroke-width="1.3" stroke-linejoin="round"/>
+      <polygon points="8,5 24,5 21,12 11,12" fill="url(#grad-ff-top)"/>
+      <polygon points="2,12 8,5 11,12" fill="#7dd3fc"/>
+      <polygon points="30,12 24,5 21,12" fill="#0ea5e9"/>
+      <polygon points="11,12 21,12 16,28.5" fill="#38bdf8"/>
+      <polygon points="2,12 11,12 16,28.5" fill="#0284c7" fill-opacity="0.88"/>
+      <polygon points="21,12 30,12 16,28.5" fill="#0369a1" fill-opacity="0.92"/>
+      <path d="M12.5 8.5l1.2 1.2 2.3-2.2" fill="none" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round"/>
+      <path d="M26 5.5l.8 1.8 1.8.8-1.8.8-.8 1.8-.8-1.8-1.8-.8 1.8-.8z" fill="#ffffff"/>
+    </symbol>
+
+    <!-- 2. Roblox: Moneda hexagonal dorada EXACTA de BuxRush -->
+    <symbol id="icon-curr-robux" viewBox="0 0 32 32">
+      <polygon points="16,2 28,9 28,23 16,30 4,23 4,9" fill="none" stroke="url(#grad-robux-gold)" stroke-width="2.6" stroke-linejoin="round"/>
+      <polygon points="16,6 24.5,11 24.5,21 16,26 7.5,21 7.5,11" fill="url(#grad-robux-gold)" fill-opacity="0.16" stroke="url(#grad-robux-gold)" stroke-width="1.4" stroke-linejoin="round"/>
+      <rect x="12.2" y="12.2" width="7.6" height="7.6" rx="1.6" fill="url(#grad-robux-gold)"/>
+    </symbol>
+
+    <!-- 3. Mobile Legends: Diamante zafiro electrico biselado -->
+    <symbol id="icon-curr-mlbb-diamond" viewBox="0 0 32 32">
+      <polygon points="16,2.5 28.5,11.5 16,29.5 3.5,11.5" fill="url(#grad-mlbb)" stroke="#bae6fd" stroke-width="1.4" stroke-linejoin="round"/>
+      <polygon points="16,2.5 22,11.5 16,16 10,11.5" fill="#e0f2fe" fill-opacity="0.9"/>
+      <polygon points="10,11.5 16,16 16,29.5 3.5,11.5" fill="#2563eb" fill-opacity="0.65"/>
+      <polygon points="22,11.5 28.5,11.5 16,29.5 16,16" fill="#1e3a8a" fill-opacity="0.72"/>
+      <polygon points="16,9 19,12.5 16,17.5 13,12.5" fill="#ffffff" fill-opacity="0.85"/>
+    </symbol>
+
+    <!-- 4. Blood Strike: Lingote / Oro tactico metalico -->
+    <symbol id="icon-curr-bs-gold" viewBox="0 0 32 32">
+      <polygon points="8,8 24,8 28.5,23.5 3.5,23.5" fill="url(#grad-gold-bar)" stroke="#fef08a" stroke-width="1.4" stroke-linejoin="round"/>
+      <polygon points="10.5,11 21.5,11 24,20.5 8,20.5" fill="#fef08a" fill-opacity="0.32" stroke="#fff7cc" stroke-width="1"/>
+      <path d="M11.5 13.5h9M10 17.5h12" stroke="#92400e" stroke-width="1.5" stroke-linecap="round" stroke-opacity="0.55"/>
+      <path d="M25.5 6l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z" fill="#fff7cc"/>
+    </symbol>
+
+    <!-- 5. PUBG Mobile: Moneda / Ficha dorada UC -->
+    <symbol id="icon-curr-uc" viewBox="0 0 32 32">
+      <rect x="3" y="6" width="26" height="20" rx="5" fill="url(#grad-gold-bar)" stroke="#fef08a" stroke-width="1.5"/>
+      <rect x="5.5" y="8.5" width="21" height="15" rx="3" fill="#451a03" fill-opacity="0.32" stroke="#fef08a" stroke-width="0.9" stroke-opacity="0.7"/>
+      <path d="M9.5 12.2v5.4a2.7 2.7 0 0 0 5.4 0v-5.4" fill="none" stroke="#fffbeb" stroke-width="2.3" stroke-linecap="round"/>
+      <path d="M22.5 13.4a3.5 3.5 0 1 0 0 5.2" fill="none" stroke="#fffbeb" stroke-width="2.3" stroke-linecap="round"/>
+    </symbol>
+
+    <!-- 6. Marvel Rivals: Celosia / Lattice dorado cosmico -->
+    <symbol id="icon-curr-lattice" viewBox="0 0 32 32">
+      <polygon points="16,2.5 29.5,16 16,29.5 2.5,16" fill="url(#grad-gold-bar)" stroke="#fef08a" stroke-width="1.5" stroke-linejoin="round"/>
+      <polygon points="16,7 25,16 16,25 7,16" fill="#fffbeb" fill-opacity="0.28" stroke="#fef3c7" stroke-width="1.2" stroke-linejoin="round"/>
+      <polygon points="16,11 21,16 16,21 11,16" fill="#fffbeb"/>
+    </symbol>
+
+    <!-- 7. Wild Rift: Wild Core cristal cian con marco dorado -->
+    <symbol id="icon-curr-wc" viewBox="0 0 32 32">
+      <polygon points="16,2.5 27,9.5 27,22.5 16,29.5 5,22.5 5,9.5" fill="#0b1f3a" stroke="url(#grad-rp-gold)" stroke-width="2" stroke-linejoin="round"/>
+      <polygon points="16,6 23,16 16,26 9,16" fill="url(#grad-wc)" stroke="#cffafe" stroke-width="1.1" stroke-linejoin="round"/>
+      <polygon points="16,10 19.5,16 16,22 12.5,16" fill="#ecfeff" fill-opacity="0.88"/>
+    </symbol>
+
+    <!-- 8. Valorant: Moneda VP coral-rojo con insignia V -->
+    <symbol id="icon-curr-vp" viewBox="0 0 32 32">
+      <circle cx="16" cy="16" r="13" fill="#0f1923" stroke="#ff4655" stroke-width="2.2"/>
+      <circle cx="16" cy="16" r="10.2" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1"/>
+      <path d="M8.8 11.2L14.8 21.5h3.7L12.6 11.2H8.8z" fill="#ff4655"/>
+      <path d="M23.2 11.2L18.4 19h3.4l1.4-2.3v-5.5z" fill="#ffffff"/>
+    </symbol>
+
+    <!-- 9. League of Legends: Moneda RP oro Hextech -->
+    <symbol id="icon-curr-rp" viewBox="0 0 32 32">
+      <circle cx="16" cy="16" r="13" fill="#0a2536" stroke="url(#grad-rp-gold)" stroke-width="2.4"/>
+      <circle cx="16" cy="16" r="9.6" fill="none" stroke="#0ac8b9" stroke-opacity="0.45" stroke-width="1.2"/>
+      <path d="M16 7.5l2.4 6.1 6.1 2.4-6.1 2.4-2.4 6.1-2.4-6.1-6.1-2.4 6.1-2.4z" fill="url(#grad-rp-gold)"/>
+      <circle cx="16" cy="16" r="2.2" fill="#fff7cc"/>
+    </symbol>
+
+    <!-- Fallback generico para juegos futuros Plug & Play -->
+    <symbol id="icon-curr-coin" viewBox="0 0 32 32">
+      <circle cx="16" cy="16" r="12" fill="url(#grad-robux-gold)" stroke="#fff099" stroke-width="1.6"/>
+      <circle cx="16" cy="16" r="6" fill="#fffbeb" fill-opacity="0.5"/>
+    </symbol>
+
+    <!-- Iconos especificos para Pases, Combos y Cofres por juego -->
+    <!-- Mobile Legends: Pase Semanal / Mensual (escudo zafiro con corona dorada) -->
+    <symbol id="icon-item-mlbb-pass" viewBox="0 0 32 32">
+      <path d="M16 3L27 7.5v8.2c0 6.4-4.5 11.1-11 13.3C9.5 26.8 5 22.1 5 15.7V7.5L16 3z" fill="url(#grad-mlbb)" stroke="#fde047" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M10 19.5l1.4-6.5 4.6 3 4.6-3 1.4 6.5H10z" fill="#fde047" stroke="#fffbeb" stroke-width="0.9" stroke-linejoin="round"/>
+      <circle cx="16" cy="10.2" r="1.5" fill="#fffbeb"/>
+    </symbol>
+
+    <!-- Mobile Legends: Combo Diamantes + Pase -->
+    <symbol id="icon-item-mlbb-combo" viewBox="0 0 32 32">
+      <path d="M19.5 4L28 7.5v6.8c0 5-3.4 8.7-8.5 10.5-5.1-1.8-8.5-5.5-8.5-10.5V7.5L19.5 4z" fill="url(#grad-gold-bar)" stroke="#fef08a" stroke-width="1.4" stroke-linejoin="round"/>
+      <path d="M15.5 15.5l1-4.5 3 2.2 3-2.2 1 4.5h-8z" fill="#fffbeb"/>
+      <polygon points="11.5,11 19,17 11.5,28.5 4,17" fill="url(#grad-mlbb)" stroke="#e0f2fe" stroke-width="1.4" stroke-linejoin="round"/>
+      <polygon points="11.5,11 15.2,17 11.5,20 7.8,17" fill="#ffffff" fill-opacity="0.72"/>
+    </symbol>
+
+    <!-- Blood Strike: Cofre / Boveda tactica carmesi y oro -->
+    <symbol id="icon-item-bs-chest" viewBox="0 0 32 32">
+      <rect x="4" y="9" width="24" height="17" rx="3.2" fill="#290a10" stroke="url(#grad-gold-bar)" stroke-width="1.9"/>
+      <path d="M4 15.5h24" stroke="#f59e0b" stroke-width="2.2"/>
+      <path d="M6.5 9l2.5-3.5h14L25.5 9" fill="#b91c1c" stroke="#fde047" stroke-width="1.5" stroke-linejoin="round"/>
+      <rect x="13" y="13.2" width="6" height="5.6" rx="1.2" fill="#fde047"/>
+      <circle cx="16" cy="16" r="1.2" fill="#7f1d1d"/>
+    </symbol>
+
+    <!-- Blood Strike: Pase de Batalla tactico carmesi/oro -->
+    <symbol id="icon-item-bs-pass" viewBox="0 0 32 32">
+      <polygon points="16,2.8 27.5,8.2 25.2,23.2 16,29.2 6.8,23.2 4.5,8.2" fill="#7f1d1d" stroke="url(#grad-gold-bar)" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M10.5 14.2L16 10l5.5 4.2M10.5 19L16 14.8 21.5 19" fill="none" stroke="#fef08a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <polygon points="16,20.2 17.4,22.8 20.2,23.1 18,24.9 18.6,27.5 16,26.1 13.4,27.5 14,24.9 11.8,23.1 14.6,22.8" fill="#fde047"/>
+    </symbol>
+
+    <!-- PUBG Mobile: Elite Pass / Royale Pass escudo alado dorado -->
+    <symbol id="icon-item-pubg-pass" viewBox="0 0 32 32">
+      <path d="M4.5 9.5l5.5 2 6-6 6 6 5.5-2-3.2 12.2L16 28.5l-8.3-6.8L4.5 9.5z" fill="url(#grad-gold-bar)" stroke="#fef08a" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M10 13.5l6-4.5 6 4.5-2 7-4 3.5-4-3.5-2-7z" fill="#1c1917" fill-opacity="0.72" stroke="#fde047" stroke-width="1"/>
+      <path d="M16 12.2l1.6 3.3 3.6.5-2.6 2.5.6 3.6-3.2-1.7-3.2 1.7.6-3.6-2.6-2.5 3.6-.5z" fill="#fde047"/>
+    </symbol>
+
+    <!-- Marvel Rivals: Pase de Lujo hexagonal cosmico -->
+    <symbol id="icon-item-mr-pass" viewBox="0 0 32 32">
+      <polygon points="16,2.5 27.5,9 27.5,23 16,29.5 4.5,23 4.5,9" fill="#3b0764" stroke="url(#grad-gold-bar)" stroke-width="2" stroke-linejoin="round"/>
+      <polygon points="16,6.5 23.5,11 23.5,21 16,25.5 8.5,21 8.5,11" fill="#a855f7" fill-opacity="0.32" stroke="#e879f9" stroke-width="1.1"/>
+      <path d="M16 9.5l2.1 4.6 5 .5-3.8 3.3 1.1 4.9-4.4-2.5-4.4 2.5 1.1-4.9-3.8-3.3 5-.5z" fill="#fde047"/>
+    </symbol>
+
+    <!-- Logos Mejorados y Fieles de los 4 Metodos de Pago en Colombia -->
+    <!-- Nequi: fondo purpura oscuro + N estilizada blanca + punto magenta oficial -->
+    <symbol id="icon-nequi" viewBox="0 0 32 32">
+      <rect x="2" y="2" width="28" height="28" rx="8" fill="#21002b" stroke="#da0081" stroke-width="1.8"/>
+      <path d="M10.5 22.5V10.5l11 12V10.5" fill="none" stroke="#ffffff" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="8.2" y="8.2" width="4.4" height="4.4" rx="1.1" fill="#da0081"/>
+    </symbol>
+
+    <!-- Bancolombia: estilo Mi Bancolombia (3 barras blancas inclinadas + cinta tricolor moderna) -->
+    <symbol id="icon-bancolombia" viewBox="0 0 32 32">
+      <rect x="2" y="2" width="28" height="28" rx="8" fill="#17181c" stroke="#fdda24" stroke-width="1.7"/>
+      <g transform="rotate(-14 17 15.5)">
+        <rect x="12.5" y="8.2" width="10.2" height="3.5" rx="1.1" fill="#ffffff"/>
+        <rect x="9.5" y="13.5" width="14.2" height="3.6" rx="1.1" fill="#ffffff"/>
+        <rect x="13.8" y="18.8" width="9.2" height="3.5" rx="1.1" fill="#ffffff"/>
+      </g>
+      <path d="M3.5 19.6c3.8 2.4 7.6 5.4 10.6 9.2" fill="none" stroke="#fdda24" stroke-width="2.1" stroke-linecap="round"/>
+      <path d="M3.5 22.3c2.3 1.5 4.4 3.3 6.2 5.4" fill="none" stroke="#9b5de5" stroke-width="2" stroke-linecap="round"/>
+      <path d="M9.6 26.2c1.1 1 2 2 2.8 3" fill="none" stroke="#00d290" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
+
+    <!-- Llave Bre-B: estilo oficial purpura + B con muesca y degradado celeste-verde -->
+    <symbol id="icon-breb" viewBox="0 0 32 32">
+      <rect x="2" y="2" width="28" height="28" rx="8" fill="#1e0548" stroke="url(#grad-breb)" stroke-width="1.8"/>
+      <path d="M7.5 8.8h6.7c3.1 0 5 1.5 5 3.8 0 1.5-.9 2.6-2.3 3.1 1.7.5 2.8 1.8 2.8 3.6 0 2.6-2.1 4.1-5.4 4.1H7.5l2.1-7.3L7.5 8.8zm4.8 5.6h1.9c1.2 0 1.9-.6 1.9-1.5s-.7-1.4-1.9-1.4h-2.5l.6 2.9zm-.2 6.2h2.2c1.4 0 2.2-.6 2.2-1.7 0-1-.8-1.6-2.2-1.6h-2.1l-.1 3.3z" fill="url(#grad-breb)"/>
+      <path d="M21 15.2h4.2l.8 1.1-.8 1.1H21v-2.2z" fill="url(#grad-breb)"/>
+    </symbol>
+
+    <!-- Binance Pay: diamante oficial dorado Binance (#F3BA2F) -->
+    <symbol id="icon-binance" viewBox="0 0 32 32">
+      <rect x="2" y="2" width="28" height="28" rx="8" fill="#181510" stroke="#f3ba2f" stroke-width="1.7"/>
+      <polygon points="16,6.5 21.8,12.3 19.4,14.7 16,11.3 12.6,14.7 10.2,12.3" fill="#f3ba2f"/>
+      <polygon points="16,25.5 21.8,19.7 19.4,17.3 16,20.7 12.6,17.3 10.2,19.7" fill="#f3ba2f"/>
+      <polygon points="16,13.4 18.6,16 16,18.6 13.4,16" fill="#f3ba2f"/>
+      <polygon points="8.4,13.6 10.8,16 8.4,18.4 6,16" fill="#f3ba2f"/>
+      <polygon points="23.6,13.6 26,16 23.6,18.4 21.2,16" fill="#f3ba2f"/>
+    </symbol>
+
+    <!-- Iconos UI y Confianza -->
+    <symbol id="icon-shield" viewBox="0 0 24 24">
+      <path d="M12 2.5l7.5 3v5.8c0 4.9-3.2 9.2-7.5 10.7-4.3-1.5-7.5-5.8-7.5-10.7V5.5l7.5-3z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+      <path d="M8.8 12.2l2.2 2.2 4.4-4.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="icon-no-pass" viewBox="0 0 24 24">
+      <rect x="5" y="10.5" width="14" height="10" rx="2.2" fill="none" stroke="currentColor" stroke-width="1.9"/>
+      <path d="M8.5 10.5V7.8a3.5 3.5 0 0 1 6.7-1.4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+      <circle cx="12" cy="15.5" r="1.4" fill="currentColor"/>
+    </symbol>
+
+    <symbol id="icon-bolt" viewBox="0 0 24 24">
+      <path d="M13.5 2.5L5.5 13h6l-1 8.5 8-10.5h-6l1-8.5z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="icon-lock" viewBox="0 0 24 24">
+      <rect x="5" y="10.5" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"/>
+      <path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="icon-pin" viewBox="0 0 24 24">
+      <rect x="3" y="5" width="18" height="14" rx="2.6" fill="none" stroke="currentColor" stroke-width="1.9"/>
+      <path d="M7.5 12h9M7.5 9h4M7.5 15h6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="icon-id" viewBox="0 0 24 24">
+      <rect x="3" y="4.5" width="18" height="15" rx="2.6" fill="none" stroke="currentColor" stroke-width="1.9"/>
+      <circle cx="9" cy="11" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M6.2 16c.6-1.4 1.6-2 2.8-2s2.2.6 2.8 2M14 10h4M14 14h3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="icon-search" viewBox="0 0 24 24">
+      <circle cx="10.8" cy="10.8" r="6.8" fill="none" stroke="currentColor" stroke-width="2"/>
+      <path d="M16 16l4.5 4.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="icon-close" viewBox="0 0 24 24">
+      <path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="icon-check" viewBox="0 0 24 24">
+      <path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="icon-copy" viewBox="0 0 24 24">
+      <rect x="9" y="9" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.9"/>
+      <path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3" fill="none" stroke="currentColor" stroke-width="1.9"/>
+    </symbol>
+
+    <symbol id="icon-external" viewBox="0 0 24 24">
+      <path d="M14 4h6v6M20 4l-9.5 9.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="icon-chevron" viewBox="0 0 24 24">
+      <path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="icon-info" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.9"/>
+      <path d="M12 11v5.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="12" cy="7.8" r="1.1" fill="currentColor"/>
+    </symbol>
+
+    <symbol id="icon-whatsapp" viewBox="0 0 24 24">
+      <path d="M20.5 11.7a8.5 8.5 0 0 1-12.6 7.5L3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 20.5 11.7z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+      <path d="M9.3 8.8c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.7 1.7c.1.3 0 .5-.1.7l-.5.6c-.1.1-.2.3-.1.5.4.8 1.2 1.6 2 2 .2.1.4 0 .5-.1l.6-.5c.2-.2.5-.2.7-.1l1.7.7c.3.1.4.3.4.5v.5c0 .3-.2.6-.5.8-.5.3-1.4.5-2.6.1-1.4-.5-3-1.7-4.1-3.3-.9-1.2-1.2-2.4-.9-3.2.1-.3.2-.6.4-.9z" fill="currentColor"/>
+    </symbol>
+
+    <symbol id="icon-empty" viewBox="0 0 48 48">
+      <circle cx="22" cy="22" r="14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-dasharray="5 4"/>
+      <path d="M32.5 32.5L42 42" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+      <path d="M17 17l10 10M27 17L17 27" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="icon-step-1" viewBox="0 0 28 28">
+      <rect x="4" y="5" width="20" height="18" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.9"/>
+      <path d="M9.5 14l2.8 2.8 6.2-6.3" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="icon-step-2" viewBox="0 0 28 28">
+      <path d="M22.5 13.5a8.5 8.5 0 0 1-12.5 7.5L5.5 22.3l1.3-4.1A8.5 8.5 0 1 1 22.5 13.5z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+      <path d="M10.5 13.5h7M10.5 10.5h4.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="icon-step-3" viewBox="0 0 28 28">
+      <polygon points="14,3.5 23,8.7 23,19.3 14,24.5 5,19.3 5,8.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+      <path d="M15.2 8.2L10.5 14.5h3.8l-.8 5.3 4.8-6.3h-3.8l.7-5.3z" fill="currentColor"/>
+    </symbol>
+  </svg>
+
+  <!-- Atmosfera gamer de fondo (particulas interactivas + cuadricula + halos reactivos) -->
+  <div class="bg-atmosphere" aria-hidden="true">
+    <canvas id="bg-particles" class="bg-particles"></canvas>
+    <div class="bg-grid"></div>
+    <div class="bg-halo bg-halo--primary"></div>
+    <div class="bg-halo bg-halo--secondary"></div>
+  </div>
+
+  <a class="skip-link" href="#juegos">Saltar al catálogo de juegos</a>
+
+  <!-- Navbar fija superior -->
+  <header class="navbar" id="top">
+    <div class="container navbar-inner">
+      <a href="#top" class="brand-link" aria-label="LootRush Inicio">
+        <span class="brand-logo-wrap">
+          <img
+            src="assets/logo-lootrush.png?v=5"
+            alt="Logo oficial LootRush"
+            class="brand-logo"
+            width="42"
+            height="42"
+            onerror="this.hidden=true;this.nextElementSibling.hidden=false;"
+          >
+          <span class="brand-logo-fallback" hidden aria-hidden="true">
+            <svg viewBox="0 0 64 64" width="40" height="40"><use href="#icon-fox-emblem"></use></svg>
+          </span>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Loot<span class="brand-name-accent">Rush</span></span>
+          <span class="brand-sub">RECARGAS DIGITALES</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#juegos" class="nav-link" data-nav-target="juegos">Juegos</a>
+        <a href="#paso-paquetes" class="nav-link" data-nav-target="paso-paquetes">Paquetes</a>
+        <a href="#pagos" class="nav-link" data-nav-target="pagos">Pagos</a>
+        <a href="#como-funciona" class="nav-link" data-nav-target="como-funciona">Cómo funciona</a>
+        <a href="#faq" class="nav-link" data-nav-target="faq">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero compacto orientado a conversion mobile-first -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>9 Juegos · 148 Paquetes en COP · Colombia</span>
+          </div>
+
+          <h1 class="hero-title" id="hero-title">
+            TUS RECARGAS GAMER <span class="hero-title-accent">AL INSTANTE</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Recarga <strong>Free Fire, Roblox, Mobile Legends, Blood Strike, PUBG, Marvel Rivals y Riot Games</strong> en pesos colombianos sin tarjeta internacional. Paga fácil con <strong>Nequi, Bancolombia, <span class="nowrap">Llave Bre&#8209;B</span> o <span class="nowrap">Binance Pay</span></strong>.
+          </p>
+
+          <ul class="trust-badges" aria-label="Garantías de LootRush">
+            <li class="trust-badge">
+              <svg class="trust-icon" aria-hidden="true"><use href="#icon-shield"></use></svg>
+              <span>100% Seguro</span>
+            </li>
+            <li class="trust-badge">
+              <svg class="trust-icon" aria-hidden="true"><use href="#icon-no-pass"></use></svg>
+              <span>Sin Contraseñas</span>
+            </li>
+            <li class="trust-badge">
+              <svg class="trust-icon" aria-hidden="true"><use href="#icon-bolt"></use></svg>
+              <span>Entrega en Minutos</span>
+            </li>
+          </ul>
+
+          <div class="hero-actions">
+            <a href="#juegos" class="btn btn-primary btn-glow">
+              <span>Recargar ahora</span>
+              <svg class="btn-icon" aria-hidden="true"><use href="#icon-bolt"></use></svg>
+            </a>
+            <a
+              href="https://wa.me/573022174416?text=%C2%A1Hola%2C%20LootRush!%20Tengo%20una%20duda%20antes%20de%20hacer%20mi%20recarga."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              <svg class="btn-icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+              <span>¿Dudas? WhatsApp</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-emblem-clean">
+            <img
+              src="assets/logo-lootrush.png?v=5"
+              alt="Zorro gamer oficial de LootRush"
+              class="hero-logo-img"
+              width="340"
+              height="340"
+              onerror="this.hidden=true;this.nextElementSibling.hidden=false;"
+            >
+            <div class="hero-logo-fallback" hidden>
+              <svg class="hero-fallback-svg" viewBox="0 0 64 64" aria-hidden="true">
+                <use href="#icon-fox-emblem"></use>
+              </svg>
+              <span class="hero-fallback-label">LOOT RUSH</span>
+              <span class="hero-fallback-sub">RECARGAS DIGITALES</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selector Visual de Juegos -->
+    <section class="section games-section" id="juegos" aria-labelledby="games-title">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div>
+            <span class="section-kicker">Catálogo multijuego Colombia</span>
+            <h2 class="section-title" id="games-title">Elige tu juego</h2>
+            <p class="section-subtitle">
+              Free Fire viene listo por defecto. Toca cualquier otro título para cargar sus paquetes y su modo de entrega.
+            </p>
+          </div>
+
+          <div class="game-search-box">
+            <svg class="search-icon" aria-hidden="true"><use href="#icon-search"></use></svg>
+            <input
+              type="search"
+              id="game-search"
+              class="search-input"
+              placeholder="Buscar juego (ej: Roblox, Valorant)..."
+              autocomplete="off"
+              aria-label="Filtrar juegos por nombre"
+            >
+            <button
+              type="button"
+              id="game-search-clear"
+              class="search-clear"
+              aria-label="Limpiar búsqueda de juegos"
+              hidden
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-close"></use></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="games-selector" id="games-selector" role="tablist" aria-label="Juegos disponibles en LootRush">
+          <button
+            type="button"
+            class="game-card is-active"
+            role="tab"
+            aria-selected="true"
+            data-game-id="free-fire"
+            data-game-search="free fire free fire diamantes más vendido"
+            style="--card-accent: #ff6b1a; --card-accent-2: #ffb020;"
+          >
+            <span class="game-spotlight" aria-hidden="true"></span>
+            <span class="game-card-thumb" aria-hidden="true">
+              <img
+                src="assets/games/free-fire.png?v=3"
+                alt=""
+                class="game-thumb-img"
+                width="72"
+                height="72"
+                onerror="this.hidden=true;this.nextElementSibling.hidden=false;"
+              >
+              <span class="game-thumb-fallback" hidden>
+                <svg viewBox="0 0 32 32"><use href="#icon-game-freefire"></use></svg>
+              </span>
+            </span>
+
+            <span class="game-card-body">
+              <span class="game-card-head">
+                <span class="game-card-name">Free Fire</span>
+                <span class="game-card-badge">Más vendido</span>
+              </span>
+              <span class="game-card-meta">
+                <span class="game-card-delivery">Recarga por ID</span>
+                <span class="game-card-count">12 paq.</span>
+              </span>
+            </span>
+          </button>
+          <button
+            type="button"
+            class="game-card is-star-game"
+            role="tab"
+            aria-selected="false"
+            data-game-id="roblox"
+            data-game-search="roblox roblox robux estrella · pin"
+            style="--card-accent: #ffd700; --card-accent-2: #00d4ff;"
+          >
+            <span class="game-spotlight" aria-hidden="true"></span>
+            <span class="game-card-thumb" aria-hidden="true">
+              <img
+                src="assets/games/roblox.png?v=3"
+                alt=""
+                class="game-thumb-img"
+                width="72"
+                height="72"
+                onerror="this.hidden=true;this.nextElementSibling.hidden=false;"
+              >
+              <span class="game-thumb-fallback" hidden>
+                <svg viewBox="0 0 32 32"><use href="#icon-game-roblox"></use></svg>
+              </span>
+            </span>
+
+            <span class="game-card-body">
+              <span class="game-card-head">
+                <span class="game-card-name">Roblox</span>
+                <span class="game-card-badge">Estrella · PIN</span>
+              </span>
+              <span class="game-card-meta">
+                <span class="game-card-delivery">Código PIN</span>
+                <span class="game-card-count">27 paq.</span>
+              </span>
+            </span>
+          </button>
+          <button
+            type="button"
+            class="game-card"
+            role="tab"
+            aria-selected="false"
+            data-game-id="mobile-legends"
+            data-game-search="mobile legends: bang bang mobile legends diamantes top rentable"
+            style="--card-accent: #38bdf8; --card-accent-2: #818cf8;"
+          >
+            <span class="game-spotlight" aria-hidden="true"></span>
+            <span class="game-card-thumb" aria-hidden="true">
+              <img
+                src="assets/games/mobile-legends.png?v=3"
+                alt=""
+                class="game-thumb-img"
+                width="72"
+                height="72"
+                onerror="this.hidden=true;this.nextElementSibling.hidden=false;"
+              >
+              <span class="game-thumb-fallback" hidden>
+                <svg viewBox="0 0 32 32"><use href="#icon-game-mlbb"></use></svg>
+              </span>
+            </span>
+
+            <span class="game-card-body">
+              <span class="game-card-head">
+                <span class="game-card-name">Mobile Legends</span>
+                <span class="game-card-badge">Top Rentable</span>
+              </span>
+              <span class="game-card-meta">
+                <span class="game-card-delivery">ID + Server</span>
+                <span class="game-card-count">17 paq.</span>
+              </span>
+            </span>
+          </button>
+          <button
+            type="button"
+            class="game-card"
+            role="tab"
+            aria-selected="false"
+            data-game-id="blood-strike"
+            data-game-search="blood strike blood strike oro recarga directa"
+            style="--card-accent: #ef4444; --card-accent-2: #f97316;"
+          >
+            <span class="game-spotlight" aria-hidden="true"></span>
+            <span class="game-card-thumb" aria-hidden="true">
+              <img
+                src="assets/games/blood-strike.png?v=3"
+                alt=""
+                class="game-thumb-img"
+                width="72"
+                height="72"
+                onerror="this.hidden=true;this.nextElementSibling.hidden=false;"
+              >
+              <span class="game-thumb-fallback" hidden>
+                <svg viewBox="0 0 32 32"><use href="#icon-game-bloodstrike"></use></svg>
+              </span>
+            </span>
+
+            <span class="game-card-body">
+              <span class="game-card-head">
+                <span class="game-card-name">Blood Strike</span>
+                <span class="game-card-badge">Recarga Directa</span>
+              </span>
+              <span class="game-card-meta">
+                <span class="game-card-delivery">Recarga por ID</span>
+                <span class="game-card-count">25 paq.</span>
+              </span>
+            </span>
+          </button>
+          <button
+            type="button"
+            class="game-card"
+            role="tab"
+            aria-selected="false"
+            data-game-id="pubg-mobile"
+            data-game-search="pubg mobile pubg mobile uc recarga directa"
+            style="--card-accent: #eab308; --card-accent-2: #f59e0b;"
+          >
+            <span class="game-spotlight" aria-hidden="true"></span>
+            <span class="game-card-thumb" aria-hidden="true">
+              <img
+                src="assets/games/pubg-mobile.png?v=3"
+                alt=""
+                class="game-thumb-img"
+                width="72"
+                height="72"
+                onerror="this.hidden=true;this.nextElementSibling.hidden=false;"
+              >
+              <span class="game-thumb-fallback" hidden>
+                <svg viewBox="0 0 32 32"><use href="#icon-game-pubg"></use></svg>
+              </span>
+            </span>
+
+            <span class="game-card-body">
+              <span class="game-card-head">
+                <span class="game-card-name">PUBG Mobile</span>
+                <span class="game-card-badge">Recarga Directa</span>
+              </span>
+              <span class="game-card-meta">
+                <span class="game-card-delivery">Recarga por ID</span>
+                <span class="game-card-count">11 paq.</span>
+              </span>
+            </span>
+          </button>
+          <button
+            type="button"
+            class="game-card"
+            role="tab"
+            aria-selected="false"
+            data-game-id="marvel-rivals"
+            data-game-search="marvel rivals marvel rivals celosía nuevo hit"
+            style="--card-accent: #a855f7; --card-accent-2: #ec4899;"
+          >
+            <span class="game-spotlight" aria-hidden="true"></span>
+            <span class="game-card-thumb" aria-hidden="true">
+              <img
+                src="assets/games/marvel-rivals.png?v=3"
+                alt=""
+                class="game-thumb-img"
+                width="72"
+                height="72"
+                onerror="this.hidden=true;this.nextElementSibling.hidden=false;"
+              >
+              <span class="game-thumb-fallback" hidden>
+                <svg viewBox="0 0 32 32"><use href="#icon-game-marvel"></use></svg>
+              </span>
+            </span>
+
+            <span class="game-card-body">
+              <span class="game-card-head">
+                <span class="game-card-name">Marvel Rivals</span>
+                <span class="game-card-badge">Nuevo Hit</span>
+              </span>
+              <span class="game-card-meta">
+                <span class="game-card-delivery">Recarga por ID</span>
+                <span class="game-card-count">14 paq.</span>
+              </span>
+            </span>
+          </button>
+          <button
+            type="button"
+            class="game-card"
+            role="tab"
+            aria-selected="false"
+            data-game-id="wild-rift"
+            data-game-search="league of legends: wild rift wild rift wild cores riot oficial"
+            style="--card-accent: #06b6d4; --card-accent-2: #3b82f6;"
+          >
+            <span class="game-spotlight" aria-hidden="true"></span>
+            <span class="game-card-thumb" aria-hidden="true">
+              <img
+                src="assets/games/wild-rift.png?v=3"
+                alt=""
+                class="game-thumb-img"
+                width="72"
+                height="72"
+                onerror="this.hidden=true;this.nextElementSibling.hidden=false;"
+              >
+              <span class="game-thumb-fallback" hidden>
+                <svg viewBox="0 0 32 32"><use href="#icon-game-wildrift"></use></svg>
+              </span>
+            </span>
+
+            <span class="game-card-body">
+              <span class="game-card-head">
+                <span class="game-card-name">Wild Rift</span>
+                <span class="game-card-badge">Riot Oficial</span>
+              </span>
+              <span class="game-card-meta">
+                <span class="game-card-delivery">Código PIN</span>
+                <span class="game-card-count">11 paq.</span>
+              </span>
+            </span>
+          </button>
+          <button
+            type="button"
+            class="game-card"
+            role="tab"
+            aria-selected="false"
+            data-game-id="valorant"
+            data-game-search="valorant valorant vp riot oficial"
+            style="--card-accent: #ff4655; --card-accent-2: #fb7185;"
+          >
+            <span class="game-spotlight" aria-hidden="true"></span>
+            <span class="game-card-thumb" aria-hidden="true">
+              <img
+                src="assets/games/valorant.png?v=3"
+                alt=""
+                class="game-thumb-img"
+                width="72"
+                height="72"
+                onerror="this.hidden=true;this.nextElementSibling.hidden=false;"
+              >
+              <span class="game-thumb-fallback" hidden>
+                <svg viewBox="0 0 32 32"><use href="#icon-game-valorant"></use></svg>
+              </span>
+            </span>
+
+            <span class="game-card-body">
+              <span class="game-card-head">
+                <span class="game-card-name">Valorant</span>
+                <span class="game-card-badge">Riot Oficial</span>
+              </span>
+              <span class="game-card-meta">
+                <span class="game-card-delivery">Código PIN</span>
+                <span class="game-card-count">19 paq.</span>
+              </span>
+            </span>
+          </button>
+          <button
+            type="button"
+            class="game-card"
+            role="tab"
+            aria-selected="false"
+            data-game-id="league-of-legends"
+            data-game-search="league of legends league of legends rp riot oficial"
+            style="--card-accent: #c89b3c; --card-accent-2: #0ac8b9;"
+          >
+            <span class="game-spotlight" aria-hidden="true"></span>
+            <span class="game-card-thumb" aria-hidden="true">
+              <img
+                src="assets/games/league-of-legends.png?v=3"
+                alt=""
+                class="game-thumb-img"
+                width="72"
+                height="72"
+                onerror="this.hidden=true;this.nextElementSibling.hidden=false;"
+              >
+              <span class="game-thumb-fallback" hidden>
+                <svg viewBox="0 0 32 32"><use href="#icon-game-lol"></use></svg>
+              </span>
+            </span>
+
+            <span class="game-card-body">
+              <span class="game-card-head">
+                <span class="game-card-name">League of Legends</span>
+                <span class="game-card-badge">Riot Oficial</span>
+              </span>
+              <span class="game-card-meta">
+                <span class="game-card-delivery">Código PIN</span>
+                <span class="game-card-count">12 paq.</span>
+              </span>
+            </span>
+          </button>
+        </div>
+
+        <p class="games-empty" id="games-empty" hidden>
+          No encontramos ese juego. Prueba borrando el filtro para ver los 9 títulos disponibles.
+        </p>
+      </div>
+    </section>
+
+    <!-- Espacio de Compra Activo (3 Pasos dinamicos segun el juego) -->
+    <section class="section store-section" id="paso-paquetes" aria-labelledby="active-game-name">
+      <div class="container">
+        <!-- Banner dinamico del juego activo -->
+        <div class="active-game-banner" id="active-game-banner">
+          <div class="active-game-identity">
+            <span class="active-game-emblem" aria-hidden="true">
+              <img
+                src="assets/games/free-fire.png?v=3"
+                alt=""
+                class="active-game-cover-img"
+                id="active-game-cover"
+                width="68"
+                height="68"
+                onerror="this.hidden=true;document.getElementById('active-game-icon').hidden=false;"
+              >
+              <svg viewBox="0 0 32 32" id="active-game-icon" hidden>
+                <use href="#icon-game-freefire"></use>
+              </svg>
+            </span>
+            <div>
+              <div class="active-game-pills">
+                <span class="active-pill active-pill--accent" id="active-game-badge">Más vendido</span>
+                <span class="active-pill active-pill--delivery" id="active-game-delivery-pill">Recarga por ID</span>
+              </div>
+              <h2 class="active-game-title" id="active-game-name">Free Fire</h2>
+              <p class="active-game-tagline" id="active-game-tagline">Diamantes directos a tu ID en minutos</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- PASO 1: Subcategorias, buscador y grilla de paquetes -->
+        <div class="checkout-card" id="step-1-packages">
+          <div class="checkout-step-head">
+            <span class="step-badge" id="step-badge-1">Paso 1</span>
+            <div>
+              <h3 class="checkout-step-title">Elige tu paquete en COP</h3>
+              <p class="checkout-step-sub" id="packages-subtitle">
+                Toca el paquete de Diamantes que deseas recargar.
+              </p>
+            </div>
+          </div>
+
+          <div class="catalog-controls">
+            <div class="filter-tabs" id="category-tabs" role="tablist" aria-label="Categorías de paquetes">
+              <button
+                type="button"
+                class="filter-tab is-active"
+                role="tab"
+                aria-selected="true"
+                data-filter="diamantes"
+              >
+                Diamantes <span class="tab-count">12</span>
+              </button>
+            </div>
+
+            <div class="search-box">
+              <svg class="search-icon" aria-hidden="true"><use href="#icon-search"></use></svg>
+              <input
+                type="search"
+                id="package-search"
+                class="search-input"
+                placeholder="Buscar paquete o precio..."
+                autocomplete="off"
+                aria-label="Buscar paquete del juego activo"
+              >
+              <button
+                type="button"
+                id="package-search-clear"
+                class="search-clear"
+                aria-label="Limpiar búsqueda de paquetes"
+                hidden
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-close"></use></svg>
+              </button>
+            </div>
+          </div>
+
+          <p class="catalog-live-status" id="catalog-live-status" aria-live="polite" aria-atomic="true">
+            Mostrando 12 paquetes de Free Fire
+          </p>
+
+          <div class="packages-grid" id="packages-grid">
+            <button
+              type="button"
+              class="package-card"
+              data-package-id="ff-110"
+              aria-pressed="false"
+            >
+              <span class="card-spotlight" aria-hidden="true"></span>
+              <span class="badge-selected" aria-hidden="true">✓ Elegido</span>
+
+              <span class="package-amount">
+                <svg class="coin-icon" aria-hidden="true"><use href="#icon-curr-ff-diamond"></use></svg>
+                <span class="package-label">110 Diamantes</span>
+              </span>
+
+              <span class="package-divider" aria-hidden="true"></span>
+
+              <span class="package-price">
+                <span class="price-symbol">$</span>
+                <span class="price-amount">4.500</span>
+                <span class="price-currency">COP</span>
+              </span>
+
+              <span class="package-action-hint">Toca para elegir</span>
+            </button>
+            <button
+              type="button"
+              class="package-card"
+              data-package-id="ff-220"
+              aria-pressed="false"
+            >
+              <span class="card-spotlight" aria-hidden="true"></span>
+              <span class="badge-selected" aria-hidden="true">✓ Elegido</span>
+
+              <span class="package-amount">
+                <svg class="coin-icon" aria-hidden="true"><use href="#icon-curr-ff-diamond"></use></svg>
+                <span class="package-label">220 Diamantes</span>
+              </span>
+
+              <span class="package-divider" aria-hidden="true"></span>
+
+              <span class="package-price">
+                <span class="price-symbol">$</span>
+                <span class="price-amount">8.800</span>
+                <span class="price-currency">COP</span>
+              </span>
+
+              <span class="package-action-hint">Toca para elegir</span>
+            </button>
+            <button
+              type="button"
+              class="package-card"
+              data-package-id="ff-341"
+              aria-pressed="false"
+            >
+              <span class="card-spotlight" aria-hidden="true"></span>
+              <span class="badge-selected" aria-hidden="true">✓ Elegido</span>
+
+              <span class="package-amount">
+                <svg class="coin-icon" aria-hidden="true"><use href="#icon-curr-ff-diamond"></use></svg>
+                <span class="package-label">341 Diamantes</span>
+              </span>
+
+              <span class="package-divider" aria-hidden="true"></span>
+
+              <span class="package-price">
+                <span class="price-symbol">$</span>
+                <span class="price-amount">12.600</span>
+                <span class="price-currency">COP</span>
+              </span>
+
+              <span class="package-action-hint">Toca para elegir</span>
+            </button>
+            <button
+              type="button"
+              class="package-card"
+              data-package-id="ff-451"
+              aria-pressed="false"
+            >
+              <span class="card-spotlight" aria-hidden="true"></span>
+              <span class="badge-selected" aria-hidden="true">✓ Elegido</span>
+
+              <span class="package-amount">
+                <svg class="coin-icon" aria-hidden="true"><use href="#icon-curr-ff-diamond"></use></svg>
+                <span class="package-label">451 Diamantes</span>
+              </span>
+
+              <span class="package-divider" aria-hidden="true"></span>
+
+              <span class="package-price">
+                <span class="price-symbol">$</span>
+                <span class="price-amount">17.000</span>
+                <span class="price-currency">COP</span>
+              </span>
+
+              <span class="package-action-hint">Toca para elegir</span>
+            </button>
+            <button
+              type="button"
+              class="package-card"
+              data-package-id="ff-572"
+              aria-pressed="false"
+            >
+              <span class="card-spotlight" aria-hidden="true"></span>
+              <span class="badge-selected" aria-hidden="true">✓ Elegido</span>
+
+              <span class="package-amount">
+                <svg class="coin-icon" aria-hidden="true"><use href="#icon-curr-ff-diamond"></use></svg>
+                <span class="package-label">572 Diamantes</span>
+              </span>
+
+              <span class="package-divider" aria-hidden="true"></span>
+
+              <span class="package-price">
+                <span class="price-symbol">$</span>
+                <span class="price-amount">20.600</span>
+                <span class="price-currency">COP</span>
+              </span>
+
+              <span class="package-action-hint">Toca para elegir</span>
+            </button>
+            <button
+              type="button"
+              class="package-card"
+              data-package-id="ff-682"
+              aria-pressed="false"
+            >
+              <span class="card-spotlight" aria-hidden="true"></span>
+              <span class="badge-selected" aria-hidden="true">✓ Elegido</span>
+
+              <span class="package-amount">
+                <svg class="coin-icon" aria-hidden="true"><use href="#icon-curr-ff-diamond"></use></svg>
+                <span class="package-label">682 Diamantes</span>
+              </span>
+
+              <span class="package-divider" aria-hidden="true"></span>
+
+              <span class="package-price">
+                <span class="price-symbol">$</span>
+                <span class="price-amount">25.000</span>
+                <span class="price-currency">COP</span>
+              </span>
+
+              <span class="package-action-hint">Toca para elegir</span>
+            </button>
+            <button
+              type="button"
+              class="package-card is-featured"
+              data-package-id="ff-1166"
+              aria-pressed="false"
+            >
+              <span class="card-spotlight" aria-hidden="true"></span>
+              <span class="badge-featured">★ Popular</span>
+              <span class="badge-selected" aria-hidden="true">✓ Elegido</span>
+
+              <span class="package-amount">
+                <svg class="coin-icon" aria-hidden="true"><use href="#icon-curr-ff-diamond"></use></svg>
+                <span class="package-label">1.166 Diamantes</span>
+              </span>
+
+              <span class="package-divider" aria-hidden="true"></span>
+
+              <span class="package-price">
+                <span class="price-symbol">$</span>
+                <span class="price-amount">40.600</span>
+                <span class="price-currency">COP</span>
+              </span>
+
+              <span class="package-action-hint">Toca para elegir</span>
+            </button>
+            <button
+              type="button"
+              class="package-card"
+              data-package-id="ff-1738"
+              aria-pressed="false"
+            >
+              <span class="card-spotlight" aria-hidden="true"></span>
+              <span class="badge-selected" aria-hidden="true">✓ Elegido</span>
+
+              <span class="package-amount">
+                <svg class="coin-icon" aria-hidden="true"><use href="#icon-curr-ff-diamond"></use></svg>
+                <span class="package-label">1.738 Diamantes</span>
+              </span>
+
+              <span class="package-divider" aria-hidden="true"></span>
+
+              <span class="package-price">
+                <span class="price-symbol">$</span>
+                <span class="price-amount">61.100</span>
+                <span class="price-currency">COP</span>
+              </span>
+
+              <span class="package-action-hint">Toca para elegir</span>
+            </button>
+            <button
+              type="button"
+              class="package-card"
+              data-package-id="ff-2398"
+              aria-pressed="false"
+            >
+              <span class="card-spotlight" aria-hidden="true"></span>
+              <span class="badge-selected" aria-hidden="true">✓ Elegido</span>
+
+              <span class="package-amount">
+                <svg class="coin-icon" aria-hidden="true"><use href="#icon-curr-ff-diamond"></use></svg>
+                <span class="package-label">2.398 Diamantes</span>
+              </span>
+
+              <span class="package-divider" aria-hidden="true"></span>
+
+              <span class="package-price">
+                <span class="price-symbol">$</span>
+                <span class="price-amount">80.600</span>
+                <span class="price-currency">COP</span>
+              </span>
+
+              <span class="package-action-hint">Toca para elegir</span>
+            </button>
+            <button
+              type="button"
+              class="package-card"
+              data-package-id="ff-3080"
+              aria-pressed="false"
+            >
+              <span class="card-spotlight" aria-hidden="true"></span>
+              <span class="badge-selected" aria-hidden="true">✓ Elegido</span>
+
+              <span class="package-amount">
+                <svg class="coin-icon" aria-hidden="true"><use href="#icon-curr-ff-diamond"></use></svg>
+                <span class="package-label">3.080 Diamantes</span>
+              </span>
+
+              <span class="package-divider" aria-hidden="true"></span>
+
+              <span class="package-price">
+                <span class="price-symbol">$</span>
+                <span class="price-amount">105.600</span>
+                <span class="price-currency">COP</span>
+              </span>
+
+              <span class="package-action-hint">Toca para elegir</span>
+            </button>
+            <button
+              type="button"
+              class="package-card"
+              data-package-id="ff-6160"
+              aria-pressed="false"
+            >
+              <span class="card-spotlight" aria-hidden="true"></span>
+              <span class="badge-selected" aria-hidden="true">✓ Elegido</span>
+
+              <span class="package-amount">
+                <svg class="coin-icon" aria-hidden="true"><use href="#icon-curr-ff-diamond"></use></svg>
+                <span class="package-label">6.160 Diamantes</span>
+              </span>
+
+              <span class="package-divider" aria-hidden="true"></span>
+
+              <span class="package-price">
+                <span class="price-symbol">$</span>
+                <span class="price-amount">191.500</span>
+                <span class="price-currency">COP</span>
+              </span>
+
+              <span class="package-action-hint">Toca para elegir</span>
+            </button>
+            <button
+              type="button"
+              class="package-card"
+              data-package-id="ff-7667"
+              aria-pressed="false"
+            >
+              <span class="card-spotlight" aria-hidden="true"></span>
+              <span class="badge-selected" aria-hidden="true">✓ Elegido</span>
+
+              <span class="package-amount">
+                <svg class="coin-icon" aria-hidden="true"><use href="#icon-curr-ff-diamond"></use></svg>
+                <span class="package-label">7.667 Diamantes</span>
+              </span>
+
+              <span class="package-divider" aria-hidden="true"></span>
+
+              <span class="package-price">
+                <span class="price-symbol">$</span>
+                <span class="price-amount">244.600</span>
+                <span class="price-currency">COP</span>
+              </span>
+
+              <span class="package-action-hint">Toca para elegir</span>
+            </button>
+          </div>
+
+          <div class="empty-state" id="packages-empty" hidden>
+            <div class="empty-state-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><use href="#icon-empty"></use></svg>
+            </div>
+            <h4 class="empty-state-title">Sin coincidencias</h4>
+            <p class="empty-state-text">Prueba con otra cantidad o limpia el filtro para ver todos los paquetes de este juego.</p>
+            <button type="button" class="btn btn-primary btn-sm" id="packages-reset-btn">
+              Ver todos los paquetes
+            </button>
+          </div>
+        </div>
+
+        <!-- PASO 2: Formulario Dinamico de Entrega (direct_uid | direct_uid_zone | pin_code) -->
+        <div class="checkout-card" id="step-2-delivery">
+          <div class="checkout-step-head">
+            <span class="step-badge" id="step-badge-2">Paso 2</span>
+            <div class="checkout-step-head-body">
+              <h3 class="checkout-step-title" id="delivery-step-title">Datos de entrega</h3>
+              <p class="checkout-step-sub" id="delivery-step-sub">
+                Ingresa tu ID de jugador correctamente. Nunca pedimos contraseñas.
+              </p>
+            </div>
+            <span class="saved-id-chip" id="saved-id-chip" hidden>✓ ID guardado</span>
+          </div>
+
+          <!-- Modo A: 1 campo (direct_uid) -->
+          <div class="delivery-panel" id="delivery-direct-uid">
+            <div class="field-group">
+              <label class="field-label" for="input-uid" id="label-uid">
+                ID de jugador (Free Fire) <span class="req-mark">*</span>
+              </label>
+              <div class="field-input-wrap">
+                <svg class="field-icon" aria-hidden="true"><use href="#icon-id"></use></svg>
+                <input
+                  type="text"
+                  id="input-uid"
+                  class="field-input"
+                  placeholder="Ej: 1849203847"
+                  inputmode="numeric"
+                  autocomplete="off"
+                  spellcheck="false"
+                >
+              </div>
+              <p class="field-error" id="error-uid" role="alert" hidden></p>
+              <p class="field-help" id="help-uid">
+                <svg class="help-icon" aria-hidden="true"><use href="#icon-info"></use></svg>
+                <span>Abre Free Fire, toca tu perfil en la esquina superior izquierda y copia el número ID debajo de tu apodo.</span>
+              </p>
+            </div>
+          </div>
+
+          <!-- Modo B: 2 campos (direct_uid_zone — Mobile Legends) -->
+          <div class="delivery-panel" id="delivery-direct-uid-zone" hidden>
+            <div class="field-row-2">
+              <div class="field-group">
+                <label class="field-label" for="input-zone-uid" id="label-zone-uid">
+                  User ID <span class="req-mark">*</span>
+                </label>
+                <div class="field-input-wrap">
+                  <svg class="field-icon" aria-hidden="true"><use href="#icon-id"></use></svg>
+                  <input
+                    type="text"
+                    id="input-zone-uid"
+                    class="field-input"
+                    placeholder="Ej: 123456789"
+                    inputmode="numeric"
+                    autocomplete="off"
+                    spellcheck="false"
+                  >
+                </div>
+                <p class="field-error" id="error-zone-uid" role="alert" hidden></p>
+              </div>
+
+              <div class="field-group">
+                <label class="field-label" for="input-zone-server" id="label-zone-server">
+                  Server ID <span class="req-mark">*</span>
+                </label>
+                <div class="field-input-wrap">
+                  <svg class="field-icon" aria-hidden="true"><use href="#icon-bolt"></use></svg>
+                  <input
+                    type="text"
+                    id="input-zone-server"
+                    class="field-input"
+                    placeholder="Ej: 5234"
+                    inputmode="numeric"
+                    autocomplete="off"
+                    spellcheck="false"
+                  >
+                </div>
+                <p class="field-error" id="error-zone-server" role="alert" hidden></p>
+              </div>
+            </div>
+            <p class="field-help" id="help-zone">
+              <svg class="help-icon" aria-hidden="true"><use href="#icon-info"></use></svg>
+              <span></span>
+            </p>
+          </div>
+
+          <!-- Modo C: Codigo PIN Oficial (pin_code — Roblox, Wild Rift, Valorant, LoL) -->
+          <div class="delivery-panel" id="delivery-pin-code" hidden>
+            <div class="pin-delivery-card">
+              <div class="pin-delivery-left">
+                <span class="pin-official-badge" id="pin-badge-text">
+                  <svg class="pin-badge-icon" aria-hidden="true"><use href="#icon-shield"></use></svg>
+                  <span>Entrega por Código PIN Oficial (Sin contraseñas)</span>
+                </span>
+                <p class="pin-delivery-summary" id="pin-summary-text"></p>
+              </div>
+              <div class="pin-delivery-actions">
+                <button type="button" class="btn btn-primary btn-sm" id="open-tutorial-btn">
+                  <svg class="btn-icon" aria-hidden="true"><use href="#icon-pin"></use></svg>
+                  <span>Ver tutorial de canje</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PASO 3: Metodos de Pago en Colombia -->
+        <div class="checkout-card is-step-done" id="pagos">
+          <div class="checkout-step-head">
+            <span class="step-badge is-done" id="step-badge-3">Paso 3 ✓</span>
+            <div>
+              <h3 class="checkout-step-title">Elige tu método de pago</h3>
+              <p class="checkout-step-sub">
+                Tu elección se guarda automáticamente y aparece lista en tu mensaje de WhatsApp.
+              </p>
+            </div>
+          </div>
+
+          <div class="payments-grid" id="payments-grid" role="radiogroup" aria-label="Métodos de pago en Colombia">
+            <button
+              type="button"
+              class="payment-card is-selected"
+              role="radio"
+              aria-checked="true"
+              data-payment-id="nequi"
+              style="--payment-accent: #da0081;"
+            >
+              <span class="payment-icon-wrap" aria-hidden="true">
+                <svg class="payment-icon"><use href="#icon-nequi"></use></svg>
+              </span>
+              <span class="payment-info">
+                <span class="payment-name">Nequi</span>
+                <span class="payment-desc">Transferencia al instante</span>
+              </span>
+              <span class="payment-check" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><use href="#icon-check"></use></svg>
+              </span>
+            </button>
+            <button
+              type="button"
+              class="payment-card"
+              role="radio"
+              aria-checked="false"
+              data-payment-id="bancolombia"
+              style="--payment-accent: #fdda24;"
+            >
+              <span class="payment-icon-wrap" aria-hidden="true">
+                <svg class="payment-icon"><use href="#icon-bancolombia"></use></svg>
+              </span>
+              <span class="payment-info">
+                <span class="payment-name">Bancolombia</span>
+                <span class="payment-desc">App o corresponsal</span>
+              </span>
+              <span class="payment-check" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><use href="#icon-check"></use></svg>
+              </span>
+            </button>
+            <button
+              type="button"
+              class="payment-card"
+              role="radio"
+              aria-checked="false"
+              data-payment-id="bre-b"
+              style="--payment-accent: #00e5a0;"
+            >
+              <span class="payment-icon-wrap" aria-hidden="true">
+                <svg class="payment-icon"><use href="#icon-breb"></use></svg>
+              </span>
+              <span class="payment-info">
+                <span class="payment-name">Llave Bre-B</span>
+                <span class="payment-desc">Inmediata 24/7</span>
+              </span>
+              <span class="payment-check" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><use href="#icon-check"></use></svg>
+              </span>
+            </button>
+            <button
+              type="button"
+              class="payment-card"
+              role="radio"
+              aria-checked="false"
+              data-payment-id="binance"
+              style="--payment-accent: #f3ba2f;"
+            >
+              <span class="payment-icon-wrap" aria-hidden="true">
+                <svg class="payment-icon"><use href="#icon-binance"></use></svg>
+              </span>
+              <span class="payment-info">
+                <span class="payment-name">Binance Pay</span>
+                <span class="payment-desc">USDT sin comisiones</span>
+              </span>
+              <span class="payment-check" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><use href="#icon-check"></use></svg>
+              </span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Como Funciona (3 Pasos) -->
+    <section class="section how-section" id="como-funciona" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Rápido, seguro y sin fricción</span>
+          <h2 class="section-title" id="how-title">¿Cómo funciona LootRush?</h2>
+          <p class="section-subtitle">
+            Tres pasos simples para recibir tus recargas directas o códigos PIN oficiales en Colombia.
+          </p>
+        </div>
+
+        <ol class="steps-grid">
+          <li class="step-card">
+            <span class="step-number" aria-hidden="true">01</span>
+            <span class="step-icon-wrap" aria-hidden="true">
+              <svg class="step-icon"><use href="#icon-step-1"></use></svg>
+            </span>
+            <h3 class="step-title">1. Elige juego y paquete</h3>
+            <p class="step-desc">
+              Selecciona tu título favorito, elige el paquete en COP y completa tu ID de jugador (si es recarga directa) o continúa directo si es Código PIN.
+            </p>
+          </li>
+
+          <li class="step-card">
+            <span class="step-number" aria-hidden="true">02</span>
+            <span class="step-icon-wrap" aria-hidden="true">
+              <svg class="step-icon"><use href="#icon-step-2"></use></svg>
+            </span>
+            <h3 class="step-title">2. Confirma y paga por WhatsApp</h3>
+            <p class="step-desc">
+              Envía tu pedido prellenado a nuestro WhatsApp oficial (302 217 4416) y paga con Nequi, Bancolombia, <span class="nowrap">Llave Bre&#8209;B</span> o <span class="nowrap">Binance Pay</span>.
+            </p>
+          </li>
+
+          <li class="step-card">
+            <span class="step-number" aria-hidden="true">03</span>
+            <span class="step-icon-wrap" aria-hidden="true">
+              <svg class="step-icon"><use href="#icon-step-3"></use></svg>
+            </span>
+            <h3 class="step-title">3. Recibe en minutos</h3>
+            <p class="step-desc">
+              Validamos tu comprobante y acreditamos tus monedas directo a tu ID o te entregamos tu Código PIN oficial listo para canjear.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Preguntas Frecuentes -->
+    <section class="section faq-section" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Resuelve tus dudas</span>
+          <h2 class="section-title" id="faq-title">Preguntas frecuentes</h2>
+        </div>
+
+        <div class="faq-list" id="faq-list">
+          <article class="faq-item">
+            <h3 class="faq-heading">
+              <button
+                type="button"
+                class="faq-trigger"
+                aria-expanded="false"
+                aria-controls="faq-seguridad-panel"
+                id="faq-seguridad-trigger"
+              >
+                <span>¿Necesitan mi contraseña para recargar?</span>
+                <svg class="accordion-chevron" aria-hidden="true"><use href="#icon-chevron"></use></svg>
+              </button>
+            </h3>
+            <div
+              class="faq-panel"
+              id="faq-seguridad-panel"
+              role="region"
+              aria-labelledby="faq-seguridad-trigger"
+              hidden
+            >
+              <p class="faq-answer">Jamás te pediremos contraseñas, códigos 2FA ni acceso a tus cuentas. En juegos de recarga directa solo usamos tu ID de jugador (y Server ID en Mobile Legends). En Roblox, Wild Rift, Valorant y League of Legends te entregamos un código PIN oficial que tú mismo canjeas en la plataforma del juego.</p>
+            </div>
+          </article>
+          <article class="faq-item">
+            <h3 class="faq-heading">
+              <button
+                type="button"
+                class="faq-trigger"
+                aria-expanded="false"
+                aria-controls="faq-diferencia-panel"
+                id="faq-diferencia-trigger"
+              >
+                <span>¿Cuál es la diferencia entre recarga directa y código PIN?</span>
+                <svg class="accordion-chevron" aria-hidden="true"><use href="#icon-chevron"></use></svg>
+              </button>
+            </h3>
+            <div
+              class="faq-panel"
+              id="faq-diferencia-panel"
+              role="region"
+              aria-labelledby="faq-diferencia-trigger"
+              hidden
+            >
+              <p class="faq-answer">En la recarga directa (Free Fire, Mobile Legends, Blood Strike, PUBG Mobile y Marvel Rivals) acreditamos el paquete directo a tu ID de jugador en minutos. En entrega por Código PIN (Roblox, Wild Rift, Valorant y LoL) recibes un código digital oficial por WhatsApp con su guía paso a paso para canjearlo al instante.</p>
+            </div>
+          </article>
+          <article class="faq-item">
+            <h3 class="faq-heading">
+              <button
+                type="button"
+                class="faq-trigger"
+                aria-expanded="false"
+                aria-controls="faq-tiempo-panel"
+                id="faq-tiempo-trigger"
+              >
+                <span>¿Cuánto tarda en llegar mi recarga después de pagar?</span>
+                <svg class="accordion-chevron" aria-hidden="true"><use href="#icon-chevron"></use></svg>
+              </button>
+            </h3>
+            <div
+              class="faq-panel"
+              id="faq-tiempo-panel"
+              role="region"
+              aria-labelledby="faq-tiempo-trigger"
+              hidden
+            >
+              <p class="faq-answer">En horario de atención procesamos tu pedido en cuestión de minutos una vez verificamos tu comprobante por WhatsApp. Te confirmamos tan pronto esté acreditada o te enviamos tu código PIN.</p>
+            </div>
+          </article>
+          <article class="faq-item">
+            <h3 class="faq-heading">
+              <button
+                type="button"
+                class="faq-trigger"
+                aria-expanded="false"
+                aria-controls="faq-pagos-panel"
+                id="faq-pagos-trigger"
+              >
+                <span>¿Qué métodos de pago aceptan en Colombia?</span>
+                <svg class="accordion-chevron" aria-hidden="true"><use href="#icon-chevron"></use></svg>
+              </button>
+            </h3>
+            <div
+              class="faq-panel"
+              id="faq-pagos-panel"
+              role="region"
+              aria-labelledby="faq-pagos-trigger"
+              hidden
+            >
+              <p class="faq-answer">Aceptamos Nequi, Bancolombia, Llave Bre‑B y Binance Pay (USDT). Selecciona tu medio favorito en la tienda y aparecerá incluido automáticamente en tu pedido de WhatsApp sin necesitar tarjeta de crédito internacional.</p>
+            </div>
+          </article>
+          <article class="faq-item">
+            <h3 class="faq-heading">
+              <button
+                type="button"
+                class="faq-trigger"
+                aria-expanded="false"
+                aria-controls="faq-uid-error-panel"
+                id="faq-uid-error-trigger"
+              >
+                <span>¿Qué debo verificar antes de enviar mi pedido?</span>
+                <svg class="accordion-chevron" aria-hidden="true"><use href="#icon-chevron"></use></svg>
+              </button>
+            </h3>
+            <div
+              class="faq-panel"
+              id="faq-uid-error-panel"
+              role="region"
+              aria-labelledby="faq-uid-error-trigger"
+              hidden
+            >
+              <p class="faq-answer">En juegos con recarga directa revisa muy bien que tu ID de jugador (y Server ID en Mobile Legends) no tenga errores antes de confirmar el pago, ya que las recargas digitales se envían directamente al ID suministrado y no son reversibles.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Soporte rapido por WhatsApp -->
+        <div class="support-banner">
+          <div class="support-banner-text">
+            <strong>¿Tienes otra duda o buscas un paquete especial?</strong>
+            <span>Atención directa en Colombia por WhatsApp (302 217 4416).</span>
+          </div>
+          <a
+            href="https://wa.me/573022174416?text=%C2%A1Hola%2C%20LootRush!%20Tengo%20una%20consulta%20sobre%20las%20recargas."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-whatsapp btn-sm"
+          >
+            <svg class="btn-icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+            <span>Consultar por WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#top" class="footer-handle">@LootRush</a>
+        <p class="footer-tagline">Tienda multijuego de recargas digitales en COP · Colombia</p>
+      </div>
+
+      <nav class="footer-links" aria-label="Enlaces rápidos">
+        <a href="#top">Inicio</a>
+        <a href="#juegos">Juegos</a>
+        <a href="#pagos">Pagos</a>
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <p class="footer-disclaimer">
+        Servicio independiente de recargas digitales. LootRush no está afiliado, respaldado ni patrocinado oficialmente por los desarrolladores o editoriales de los videojuegos listados. Todas las marcas pertenecen a sus respectivos propietarios.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Barra inferior flotante de pedido (estilo BuxRush) -->
+  <aside class="sticky-bar" id="sticky-bar" aria-label="Resumen de pedido seleccionado" aria-hidden="true">
+    <div class="container sticky-bar-inner">
+      <div class="sticky-summary">
+        <span class="sticky-coin" aria-hidden="true">
+          <svg viewBox="0 0 28 28" id="sticky-coin-icon"><use href="#icon-curr-ff-diamond"></use></svg>
+        </span>
+        <div class="sticky-details">
+          <div class="sticky-main-line">
+            <span class="sticky-game-chip" id="sticky-game">Free Fire</span>
+            <strong id="sticky-package">—</strong>
+            <span class="sticky-sep" aria-hidden="true">·</span>
+            <span class="sticky-total" id="sticky-price">$0 COP</span>
+          </div>
+          <div class="sticky-sub-line">
+            <span>Pago:</span>
+            <span class="sticky-payment-pill" id="sticky-payment">Nequi</span>
+            <span class="sticky-delivery-status" id="sticky-delivery-status"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="sticky-actions">
+        <button
+          type="button"
+          class="sticky-clear-btn"
+          id="sticky-clear-btn"
+          aria-label="Quitar paquete seleccionado"
+          title="Quitar selección"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-close"></use></svg>
+        </button>
+
+        <button type="button" class="btn btn-whatsapp" id="sticky-order-btn">
+          <svg class="btn-icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+          <span>Pedir por WhatsApp</span>
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Modal de Confirmacion y Vista Previa del Pedido (estilo BuxRush) -->
+  <div
+    class="modal-backdrop"
+    id="order-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-dialog" role="document">
+      <div class="modal-header">
+        <div>
+          <span class="modal-kicker">Confirmar pedido · LootRush</span>
+          <h2 class="modal-title" id="modal-title">Tu pedido está listo</h2>
+          <p class="modal-subtitle" id="modal-package-summary">Free Fire · 110 Diamantes · $4.500 COP</p>
+        </div>
+        <button
+          type="button"
+          class="modal-close-btn"
+          id="modal-close-btn"
+          aria-label="Cerrar confirmación de pedido"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-close"></use></svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-payment-section">
+          <span class="modal-label">Método de pago:</span>
+          <div class="modal-payment-pills" id="modal-payment-pills" role="radiogroup" aria-label="Cambiar método de pago">
+            <button
+              type="button"
+              class="modal-pay-pill is-selected"
+              role="radio"
+              aria-checked="true"
+              data-modal-payment-id="nequi"
+              style="--payment-accent: #da0081;"
+            >
+              <svg class="modal-pay-icon" aria-hidden="true"><use href="#icon-nequi"></use></svg>
+              <span>Nequi</span>
+            </button>
+            <button
+              type="button"
+              class="modal-pay-pill"
+              role="radio"
+              aria-checked="false"
+              data-modal-payment-id="bancolombia"
+              style="--payment-accent: #fdda24;"
+            >
+              <svg class="modal-pay-icon" aria-hidden="true"><use href="#icon-bancolombia"></use></svg>
+              <span>Bancolombia</span>
+            </button>
+            <button
+              type="button"
+              class="modal-pay-pill"
+              role="radio"
+              aria-checked="false"
+              data-modal-payment-id="bre-b"
+              style="--payment-accent: #00e5a0;"
+            >
+              <svg class="modal-pay-icon" aria-hidden="true"><use href="#icon-breb"></use></svg>
+              <span>Llave Bre-B</span>
+            </button>
+            <button
+              type="button"
+              class="modal-pay-pill"
+              role="radio"
+              aria-checked="false"
+              data-modal-payment-id="binance"
+              style="--payment-accent: #f3ba2f;"
+            >
+              <svg class="modal-pay-icon" aria-hidden="true"><use href="#icon-binance"></use></svg>
+              <span>Binance Pay</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="chat-preview-box">
+          <div class="chat-preview-header">
+            <span class="chat-dot" aria-hidden="true"></span>
+            <span>Mensaje listo para WhatsApp (302 217 4416)</span>
+          </div>
+          <pre class="chat-preview-text" id="modal-message-preview"></pre>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" id="modal-copy-btn">
+          <svg class="btn-icon" aria-hidden="true"><use href="#icon-copy"></use></svg>
+          <span id="modal-copy-label">Copiar mensaje</span>
+        </button>
+        <a
+          href="#"
+          class="btn btn-whatsapp btn-glow-wa"
+          id="modal-whatsapp-link"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg class="btn-icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+          <span>Enviar por WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Interactivo de Tutorial de Canje (Simulador BuxRush para Roblox + Guia Riot) -->
+  <div
+    class="modal-backdrop"
+    id="tutorial-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="tutorial-modal-title"
+    hidden
+  >
+    <div class="modal-dialog modal-dialog--tutorial" role="document">
+      <div class="modal-header">
+        <div>
+          <span class="modal-kicker" id="tutorial-modal-kicker">Guía oficial de canje · Sin contraseñas</span>
+          <h2 class="modal-title" id="tutorial-modal-title">Cómo canjear tu código PIN</h2>
+          <p class="modal-subtitle" id="tutorial-modal-subtitle"></p>
+        </div>
+        <button
+          type="button"
+          class="modal-close-btn"
+          id="tutorial-close-btn"
+          aria-label="Cerrar tutorial de canje"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-close"></use></svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <!-- Vista A: Guia paso a paso generica (Riot Games y futuros juegos PIN) -->
+        <div id="tutorial-generic-view">
+          <ol class="tutorial-steps" id="tutorial-steps-list"></ol>
+
+          <div class="tutorial-demo-box">
+            <span class="tutorial-demo-label">Ejemplo de código PIN que recibirás por WhatsApp:</span>
+            <div class="tutorial-demo-chip">
+              <code id="tutorial-demo-code">RIOT-VALO-2026</code>
+              <span class="tutorial-demo-pill">100% Oficial</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Vista B: Simulador interactivo oficial de Roblox heredado de BuxRush -->
+        <div class="redeem-sim" id="tutorial-roblox-sim" hidden>
+          <div class="sim-stepper" role="tablist" aria-label="Pasos del simulador de canje Roblox">
+            <button type="button" class="sim-step-pill is-active" role="tab" aria-selected="true" data-sim-goto="1">
+              <span class="sim-step-num">1</span> Sitio oficial
+            </button>
+            <button type="button" class="sim-step-pill" role="tab" aria-selected="false" data-sim-goto="2">
+              <span class="sim-step-num">2</span> Ingresa el pin
+            </button>
+            <button type="button" class="sim-step-pill" role="tab" aria-selected="false" data-sim-goto="3">
+              <span class="sim-step-num">3</span> Saldo acreditado
+            </button>
+          </div>
+
+          <div class="sim-stage">
+            <!-- Paso 1 -->
+            <div class="sim-screen is-active" data-sim-screen="1">
+              <div class="sim-browser">
+                <div class="sim-browser-bar">
+                  <span class="sim-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+                  <a href="https://www.roblox.com/es/redeem" target="_blank" rel="noopener noreferrer" class="sim-url-bar">
+                    <svg class="sim-lock-icon" aria-hidden="true"><use href="#icon-lock"></use></svg>
+                    <span>https://www.roblox.com/es/redeem</span>
+                    <svg class="sim-url-ext" aria-hidden="true"><use href="#icon-external"></use></svg>
+                  </a>
+                </div>
+                <div class="sim-browser-body sim-browser-body--roblox">
+                  <div class="rbx-mock">
+                    <div class="rbx-topbar" aria-hidden="true">
+                      <span class="rbx-logo">ROBLOX</span>
+                      <span class="rbx-user-chip">
+                        <span class="rbx-avatar"></span>
+                        <span>@tu_usuario</span>
+                      </span>
+                    </div>
+                    <div class="rbx-main">
+                      <span class="rbx-step-tag">Paso 1 · Entra con tu propia cuenta</span>
+                      <h4 class="rbx-title">Canjear códigos de Roblox</h4>
+                      <p class="rbx-sub">
+                        Inicia sesión en la web oficial de Roblox. Verás exactamente esta pantalla lista para ingresar tu código PIN.
+                      </p>
+                      <div class="rbx-actions-row">
+                        <a href="https://www.roblox.com/es/redeem" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                          <span>Abrir roblox.com/es/redeem</span>
+                          <svg class="btn-icon" aria-hidden="true"><use href="#icon-external"></use></svg>
+                        </a>
+                        <button type="button" class="btn btn-secondary btn-sm rbx-btn-dark" id="sim-next-to-2">
+                          Ver Paso 2 →
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Paso 2 -->
+            <div class="sim-screen" data-sim-screen="2" hidden>
+              <div class="sim-browser">
+                <div class="sim-browser-bar">
+                  <span class="sim-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+                  <a href="https://www.roblox.com/es/redeem" target="_blank" rel="noopener noreferrer" class="sim-url-bar">
+                    <svg class="sim-lock-icon" aria-hidden="true"><use href="#icon-lock"></use></svg>
+                    <span>https://www.roblox.com/es/redeem</span>
+                    <svg class="sim-url-ext" aria-hidden="true"><use href="#icon-external"></use></svg>
+                  </a>
+                </div>
+                <div class="sim-browser-body sim-browser-body--roblox">
+                  <div class="rbx-mock">
+                    <div class="rbx-topbar" aria-hidden="true">
+                      <span class="rbx-logo">ROBLOX</span>
+                      <span class="rbx-user-chip">
+                        <span class="rbx-avatar"></span>
+                        <span>@tu_usuario</span>
+                      </span>
+                    </div>
+                    <div class="rbx-main">
+                      <h4 class="rbx-title">Canjear códigos de Roblox</h4>
+                      <p class="rbx-sub">Ingresa tu tarjeta de regalo o código PIN a continuación:</p>
+                      <label class="rbx-field-label" for="sim-code-input">Código</label>
+                      <div class="sim-redeem-form--rbx">
+                        <input
+                          type="text"
+                          id="sim-code-input"
+                          class="sim-code-input--rbx"
+                          placeholder="Escribe o pega tu pin aquí"
+                          readonly
+                          aria-label="Campo simulado de código de Roblox"
+                        >
+                        <button type="button" class="sim-redeem-btn--rbx" id="sim-redeem-btn">
+                          Canjear
+                        </button>
+                      </div>
+                      <div class="rbx-actions-row">
+                        <button type="button" class="btn btn-primary btn-sm" id="sim-demo-btn">
+                          <svg class="btn-icon" aria-hidden="true"><use href="#icon-bolt"></use></svg>
+                          <span>Probar código demo</span>
+                        </button>
+                        <a href="https://www.roblox.com/es/redeem" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm rbx-btn-dark">
+                          <span>Ir a Roblox real</span>
+                          <svg class="btn-icon" aria-hidden="true"><use href="#icon-external"></use></svg>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Paso 3 -->
+            <div class="sim-screen" data-sim-screen="3" hidden>
+              <div class="sim-success-card">
+                <div class="sim-success-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><use href="#icon-check"></use></svg>
+                </div>
+                <h4 class="sim-success-title">¡Saldo acreditado al instante!</h4>
+                <p class="sim-screen-text">
+                  Así de fácil se canjea tu pin en la web oficial de Roblox. Cuando recibas tu código por WhatsApp, solo entra al enlace oficial y pégalo ahí.
+                </p>
+                <div class="sim-success-actions">
+                  <a href="https://www.roblox.com/es/redeem" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                    <span>Ir a roblox.com/es/redeem</span>
+                    <svg class="btn-icon" aria-hidden="true"><use href="#icon-external"></use></svg>
+                  </a>
+                  <button type="button" class="btn btn-secondary btn-sm" id="sim-replay-btn">
+                    Repetir demo
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-footer" id="tutorial-modal-footer">
+        <button type="button" class="btn btn-secondary" id="tutorial-ok-btn">Entendido</button>
+        <a
+          href="#"
+          class="btn btn-primary btn-glow"
+          id="tutorial-official-link"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span id="tutorial-official-label">Ir al sitio oficial</span>
+          <svg class="btn-icon" aria-hidden="true"><use href="#icon-external"></use></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contenedor de toasts neones -->
+  <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="false"></div>
+
+  <!-- Configuracion publica inyectada por build.py (funciona offline, local y GitHub Pages) -->
+  <script id="lootrush-config" type="application/json">{"brand_name":"LootRush","brand_handle":"@LootRush","site_url":"https://fuglion.github.io/lootrush/","modo_demo":false,"whatsapp_number":"573022174416","whatsapp_display":"302 217 4416","default_game_id":"free-fire","default_payment_id":"nequi","footer_trm_note":"Precios en COP sujetos a actualización según tasa vigente. Entrega digital verificada para Colombia.","payment_methods":[{"id":"nequi","name":"Nequi","accent":"#da0081","description":"Transferencia al instante","icon_id":"icon-nequi","default":true},{"id":"bancolombia","name":"Bancolombia","accent":"#fdda24","description":"App o corresponsal","icon_id":"icon-bancolombia","default":false},{"id":"bre-b","name":"Llave Bre-B","accent":"#00e5a0","description":"Inmediata 24/7","icon_id":"icon-breb","default":false},{"id":"binance","name":"Binance Pay","accent":"#f3ba2f","description":"USDT sin comisiones","icon_id":"icon-binance","default":false}],"games":[{"id":"free-fire","name":"Free Fire","short_name":"Free Fire","tagline":"Diamantes directos a tu ID en minutos","badge":"Más vendido","theme_color":"#ff6b1a","theme_secondary":"#ffb020","currency_name":"Diamantes","currency_short":"Diam.","icon_id":"icon-game-freefire","cover_image":"assets/games/free-fire.png","currency_icon_id":"icon-curr-ff-diamond","delivery_type":"direct_uid","delivery_pill":"Recarga por ID","delivery_fields":{"uid_label":"ID de jugador (Free Fire)","uid_placeholder":"Ej: 1849203847","uid_help":"Abre Free Fire, toca tu perfil en la esquina superior izquierda y copia el número ID debajo de tu apodo.","uid_inputmode":"numeric"},"pin_tutorial":{},"categories":[{"id":"diamantes","label":"Diamantes","count":12}],"package_count":12,"min_price_cop":4500,"packages":[{"id":"ff-110","label":"110 Diamantes","amount":"110","price_cop":4500,"category":"diamantes","tag":"","icon_id":""},{"id":"ff-220","label":"220 Diamantes","amount":"220","price_cop":8800,"category":"diamantes","tag":"","icon_id":""},{"id":"ff-341","label":"341 Diamantes","amount":"341","price_cop":12600,"category":"diamantes","tag":"","icon_id":""},{"id":"ff-451","label":"451 Diamantes","amount":"451","price_cop":17000,"category":"diamantes","tag":"","icon_id":""},{"id":"ff-572","label":"572 Diamantes","amount":"572","price_cop":20600,"category":"diamantes","tag":"","icon_id":""},{"id":"ff-682","label":"682 Diamantes","amount":"682","price_cop":25000,"category":"diamantes","tag":"","icon_id":""},{"id":"ff-1166","label":"1.166 Diamantes","amount":"1.166","price_cop":40600,"category":"diamantes","tag":"Popular","icon_id":""},{"id":"ff-1738","label":"1.738 Diamantes","amount":"1.738","price_cop":61100,"category":"diamantes","tag":"","icon_id":""},{"id":"ff-2398","label":"2.398 Diamantes","amount":"2.398","price_cop":80600,"category":"diamantes","tag":"","icon_id":""},{"id":"ff-3080","label":"3.080 Diamantes","amount":"3.080","price_cop":105600,"category":"diamantes","tag":"","icon_id":""},{"id":"ff-6160","label":"6.160 Diamantes","amount":"6.160","price_cop":191500,"category":"diamantes","tag":"","icon_id":""},{"id":"ff-7667","label":"7.667 Diamantes","amount":"7.667","price_cop":244600,"category":"diamantes","tag":"","icon_id":""}]},{"id":"roblox","name":"Roblox","short_name":"Roblox","tagline":"Pines digitales oficiales canjeables en roblox.com/redeem","badge":"Estrella · PIN","theme_color":"#ffd700","theme_secondary":"#00d4ff","currency_name":"Robux","currency_short":"Robux","icon_id":"icon-game-roblox","cover_image":"assets/games/roblox.png","currency_icon_id":"icon-curr-robux","delivery_type":"pin_code","delivery_pill":"Código PIN","delivery_fields":{},"pin_tutorial":{"badge":"Entrega por Código PIN Oficial (Sin contraseñas)","summary":"No necesitas compartir tu usuario ni contraseña. Te entregamos un código PIN oficial que tú mismo canjeas en la web de Roblox.","redeem_url":"https://www.roblox.com/es/redeem","redeem_url_label":"Abrir roblox.com/es/redeem","demo_code":"LOOT-RBLX-2026","steps":[{"title":"Entra a la página oficial de Roblox","detail":"Abre roblox.com/es/redeem desde tu celular o PC e inicia sesión con tu propia cuenta de Roblox."},{"title":"Ingresa el código PIN","detail":"Copia el código digital que te enviamos por WhatsApp tras confirmar tu pago y pégalo en el campo 'Código'."},{"title":"Toca 'Canjear' y disfruta","detail":"Presiona Canjear y tu saldo de Robux se acreditará al instante en tu cuenta, 100% seguro."}]},"categories":[{"id":"basicos","label":"Básicos (10–400)","count":10},{"id":"populares","label":"Populares (500–1.500)","count":7},{"id":"pro","label":"Pro (1.700–7.500)","count":10}],"package_count":27,"min_price_cop":1000,"packages":[{"id":"r-10","label":"10 Robux","amount":"10","price_cop":1000,"category":"basicos","tag":"","icon_id":""},{"id":"r-20","label":"20 Robux","amount":"20","price_cop":1800,"category":"basicos","tag":"","icon_id":""},{"id":"r-30","label":"30 Robux","amount":"30","price_cop":2500,"category":"basicos","tag":"","icon_id":""},{"id":"r-40","label":"40 Robux","amount":"40","price_cop":3200,"category":"basicos","tag":"","icon_id":""},{"id":"r-50","label":"50 Robux","amount":"50","price_cop":3500,"category":"basicos","tag":"","icon_id":""},{"id":"r-100","label":"100 Robux","amount":"100","price_cop":6000,"category":"basicos","tag":"","icon_id":""},{"id":"r-150","label":"150 Robux","amount":"150","price_cop":8500,"category":"basicos","tag":"","icon_id":""},{"id":"r-200","label":"200 Robux","amount":"200","price_cop":11400,"category":"basicos","tag":"","icon_id":""},{"id":"r-300","label":"300 Robux","amount":"300","price_cop":16900,"category":"basicos","tag":"","icon_id":""},{"id":"r-400","label":"400 Robux","amount":"400","price_cop":22700,"category":"basicos","tag":"","icon_id":""},{"id":"r-500","label":"500 Robux","amount":"500","price_cop":27800,"category":"populares","tag":"","icon_id":""},{"id":"r-600","label":"600 Robux","amount":"600","price_cop":33300,"category":"populares","tag":"","icon_id":""},{"id":"r-800","label":"800 Robux","amount":"800","price_cop":44400,"category":"populares","tag":"","icon_id":""},{"id":"r-1000","label":"1.000 Robux","amount":"1.000","price_cop":54900,"category":"populares","tag":"Más vendido","icon_id":""},{"id":"r-1200","label":"1.200 Robux","amount":"1.200","price_cop":56100,"category":"populares","tag":"","icon_id":""},{"id":"r-1300","label":"1.300 Robux","amount":"1.300","price_cop":60800,"category":"populares","tag":"","icon_id":""},{"id":"r-1500","label":"1.500 Robux","amount":"1.500","price_cop":70000,"category":"populares","tag":"","icon_id":""},{"id":"r-1700","label":"1.700 Robux","amount":"1.700","price_cop":87400,"category":"pro","tag":"","icon_id":""},{"id":"r-2000","label":"2.000 Robux","amount":"2.000","price_cop":102600,"category":"pro","tag":"","icon_id":""},{"id":"r-2500","label":"2.500 Robux","amount":"2.500","price_cop":128300,"category":"pro","tag":"","icon_id":""},{"id":"r-2800","label":"2.800 Robux","amount":"2.800","price_cop":143800,"category":"pro","tag":"","icon_id":""},{"id":"r-3000","label":"3.000 Robux","amount":"3.000","price_cop":153900,"category":"pro","tag":"","icon_id":""},{"id":"r-3500","label":"3.500 Robux","amount":"3.500","price_cop":144600,"category":"pro","tag":"","icon_id":""},{"id":"r-4000","label":"4.000 Robux","amount":"4.000","price_cop":165200,"category":"pro","tag":"","icon_id":""},{"id":"r-4500","label":"4.500 Robux","amount":"4.500","price_cop":228800,"category":"pro","tag":"","icon_id":""},{"id":"r-5000","label":"5.000 Robux","amount":"5.000","price_cop":254200,"category":"pro","tag":"","icon_id":""},{"id":"r-7500","label":"7.500 Robux","amount":"7.500","price_cop":381300,"category":"pro","tag":"","icon_id":""}]},{"id":"mobile-legends","name":"Mobile Legends: Bang Bang","short_name":"Mobile Legends","tagline":"Diamantes, pases semanales y combos con User ID + Server ID","badge":"Top Rentable","theme_color":"#38bdf8","theme_secondary":"#818cf8","currency_name":"Diamantes","currency_short":"Diam.","icon_id":"icon-game-mlbb","cover_image":"assets/games/mobile-legends.png","currency_icon_id":"icon-curr-mlbb-diamond","delivery_type":"direct_uid_zone","delivery_pill":"ID + Server","delivery_fields":{"uid_label":"User ID","uid_placeholder":"Ej: 123456789","zone_label":"Server ID (Zone)","zone_placeholder":"Ej: 5234","uid_help":"En Mobile Legends toca tu avatar (arriba a la izquierda). Verás tu ID así: 123456789 (5234). El primer número es tu User ID y el que está entre paréntesis es tu Server ID.","uid_inputmode":"numeric"},"pin_tutorial":{},"categories":[{"id":"diamantes","label":"Diamantes","count":12},{"id":"pases-combos","label":"Pases y Combos","count":5}],"package_count":17,"min_price_cop":1900,"packages":[{"id":"ml-23","label":"23 Diamantes","amount":"23","price_cop":1900,"category":"diamantes","tag":"","icon_id":""},{"id":"ml-47","label":"47 Diamantes","amount":"47","price_cop":3700,"category":"diamantes","tag":"","icon_id":""},{"id":"ml-86","label":"86 Diamantes","amount":"86","price_cop":6500,"category":"diamantes","tag":"","icon_id":""},{"id":"ml-172","label":"172 Diamantes","amount":"172","price_cop":12800,"category":"diamantes","tag":"","icon_id":""},{"id":"ml-257","label":"257 Diamantes","amount":"257","price_cop":19500,"category":"diamantes","tag":"Popular","icon_id":""},{"id":"ml-343","label":"343 Diamantes","amount":"343","price_cop":26000,"category":"diamantes","tag":"","icon_id":""},{"id":"ml-706","label":"706 Diamantes","amount":"706","price_cop":53200,"category":"diamantes","tag":"","icon_id":""},{"id":"ml-1498","label":"1.498 Diamantes","amount":"1.498","price_cop":112700,"category":"diamantes","tag":"","icon_id":""},{"id":"ml-2195","label":"2.195 Diamantes","amount":"2.195","price_cop":163000,"category":"diamantes","tag":"","icon_id":""},{"id":"ml-3688","label":"3.688 Diamantes","amount":"3.688","price_cop":273300,"category":"diamantes","tag":"","icon_id":""},{"id":"ml-5532","label":"5.532 Diamantes","amount":"5.532","price_cop":410100,"category":"diamantes","tag":"","icon_id":""},{"id":"ml-9288","label":"9.288 Diamantes","amount":"9.288","price_cop":686900,"category":"diamantes","tag":"","icon_id":""},{"id":"ml-semanal-elite","label":"Paquete Semanal Élite","amount":"Semanal Élite","price_cop":3800,"category":"pases-combos","tag":"","icon_id":"icon-item-mlbb-pass"},{"id":"ml-pase-semanal","label":"Pase Semanal 7 días","amount":"Pase 7 días","price_cop":7900,"category":"pases-combos","tag":"Popular","icon_id":"icon-item-mlbb-pass"},{"id":"ml-mensual-epico","label":"Paquete Mensual Épico","amount":"Mensual Épico","price_cop":19200,"category":"pases-combos","tag":"","icon_id":"icon-item-mlbb-pass"},{"id":"ml-combo-172","label":"Combo 172 Diam. + Pase Semanal","amount":"172 + Pase","price_cop":20400,"category":"pases-combos","tag":"Combo","icon_id":"icon-item-mlbb-combo"},{"id":"ml-combo-257","label":"Combo 257 Diam. + Pase Semanal","amount":"257 + Pase","price_cop":27000,"category":"pases-combos","tag":"Combo","icon_id":"icon-item-mlbb-combo"}]},{"id":"blood-strike","name":"Blood Strike","short_name":"Blood Strike","tagline":"Oro, Pases de Batalla y Cofres fijos directo a tu ID","badge":"Recarga Directa","theme_color":"#ef4444","theme_secondary":"#f97316","currency_name":"Oro","currency_short":"Oro","icon_id":"icon-game-bloodstrike","cover_image":"assets/games/blood-strike.png","currency_icon_id":"icon-curr-bs-gold","delivery_type":"direct_uid","delivery_pill":"Recarga por ID","delivery_fields":{"uid_label":"ID de jugador (Blood Strike)","uid_placeholder":"Ej: 4928173645","uid_help":"Abre Blood Strike, entra a tu perfil en la esquina superior izquierda y copia tu ID numérico de usuario.","uid_inputmode":"numeric"},"pin_tutorial":{},"categories":[{"id":"oro","label":"Oro","count":20},{"id":"pases-cofres","label":"Pases y Cofres","count":5}],"package_count":25,"min_price_cop":1900,"packages":[{"id":"bs-56","label":"56 Oro","amount":"56","price_cop":1900,"category":"oro","tag":"","icon_id":""},{"id":"bs-105","label":"105 Oro","amount":"105","price_cop":3400,"category":"oro","tag":"","icon_id":""},{"id":"bs-116","label":"116 Oro","amount":"116","price_cop":3800,"category":"oro","tag":"","icon_id":""},{"id":"bs-320","label":"320 Oro","amount":"320","price_cop":10400,"category":"oro","tag":"","icon_id":""},{"id":"bs-352","label":"352 Oro","amount":"352","price_cop":11500,"category":"oro","tag":"","icon_id":""},{"id":"bs-540","label":"540 Oro","amount":"540","price_cop":17400,"category":"oro","tag":"","icon_id":""},{"id":"bs-594","label":"594 Oro","amount":"594","price_cop":19200,"category":"oro","tag":"","icon_id":""},{"id":"bs-645","label":"645 Oro","amount":"645","price_cop":20900,"category":"oro","tag":"","icon_id":""},{"id":"bs-1100","label":"1.100 Oro","amount":"1.100","price_cop":34900,"category":"oro","tag":"Popular","icon_id":""},{"id":"bs-1205","label":"1.205 Oro","amount":"1.205","price_cop":38300,"category":"oro","tag":"","icon_id":""},{"id":"bs-1210","label":"1.210 Oro","amount":"1.210","price_cop":38400,"category":"oro","tag":"","icon_id":""},{"id":"bs-2260","label":"2.260 Oro","amount":"2.260","price_cop":69800,"category":"oro","tag":"","icon_id":""},{"id":"bs-2486","label":"2.486 Oro","amount":"2.486","price_cop":76800,"category":"oro","tag":"","icon_id":""},{"id":"bs-2580","label":"2.580 Oro","amount":"2.580","price_cop":80000,"category":"oro","tag":"","icon_id":""},{"id":"bs-3120","label":"3.120 Oro","amount":"3.120","price_cop":97000,"category":"oro","tag":"","icon_id":""},{"id":"bs-5060","label":"5.060 Oro","amount":"5.060","price_cop":154500,"category":"oro","tag":"","icon_id":""},{"id":"bs-5800","label":"5.800 Oro","amount":"5.800","price_cop":174700,"category":"oro","tag":"","icon_id":""},{"id":"bs-6380","label":"6.380 Oro","amount":"6.380","price_cop":192200,"category":"oro","tag":"","icon_id":""},{"id":"bs-10320","label":"10.320 Oro","amount":"10.320","price_cop":312400,"category":"oro","tag":"","icon_id":""},{"id":"bs-11600","label":"11.600 Oro","amount":"11.600","price_cop":349400,"category":"oro","tag":"","icon_id":""},{"id":"bs-lucky-chest","label":"Ultra Skin Lucky Chest","amount":"Lucky Chest","price_cop":1900,"category":"pases-cofres","tag":"","icon_id":"icon-item-bs-chest"},{"id":"bs-boveda-eterna","label":"Bóveda Eterna de Revoloteo","amount":"Bóveda Eterna","price_cop":4000,"category":"pases-cofres","tag":"","icon_id":"icon-item-bs-chest"},{"id":"bs-level-up","label":"Level Up Pass","amount":"Level Up Pass","price_cop":7500,"category":"pases-cofres","tag":"","icon_id":"icon-item-bs-pass"},{"id":"bs-pase-elite","label":"Pase de Batalla Elite 520 Oro","amount":"Pase Elite","price_cop":15000,"category":"pases-cofres","tag":"Popular","icon_id":"icon-item-bs-pass"},{"id":"bs-pase-premium","label":"Pase de Batalla Premium","amount":"Pase Premium","price_cop":33400,"category":"pases-cofres","tag":"","icon_id":"icon-item-bs-pass"}]},{"id":"pubg-mobile","name":"PUBG Mobile","short_name":"PUBG Mobile","tagline":"Unknown Cash (UC) y Elite Pass al instante con tu ID","badge":"Recarga Directa","theme_color":"#eab308","theme_secondary":"#f59e0b","currency_name":"UC","currency_short":"UC","icon_id":"icon-game-pubg","cover_image":"assets/games/pubg-mobile.png","currency_icon_id":"icon-curr-uc","delivery_type":"direct_uid","delivery_pill":"Recarga por ID","delivery_fields":{"uid_label":"ID de jugador (PUBG Mobile)","uid_placeholder":"Ej: 5192837465","uid_help":"Toca tu foto de perfil en la esquina superior izquierda del lobby y copia el número ID que aparece junto a tu nombre.","uid_inputmode":"numeric"},"pin_tutorial":{},"categories":[{"id":"uc","label":"UC","count":8},{"id":"elite-pass","label":"Elite Pass","count":3}],"package_count":11,"min_price_cop":3700,"packages":[{"id":"pubg-60","label":"60 UC","amount":"60","price_cop":3700,"category":"uc","tag":"","icon_id":""},{"id":"pubg-300","label":"300 UC","amount":"300","price_cop":18100,"category":"uc","tag":"","icon_id":""},{"id":"pubg-325","label":"325 UC","amount":"325","price_cop":18700,"category":"uc","tag":"","icon_id":""},{"id":"pubg-385","label":"385 UC","amount":"385","price_cop":22400,"category":"uc","tag":"","icon_id":""},{"id":"pubg-660","label":"660 UC","amount":"660","price_cop":37400,"category":"uc","tag":"Popular","icon_id":""},{"id":"pubg-1800","label":"1.800 UC","amount":"1.800","price_cop":93400,"category":"uc","tag":"","icon_id":""},{"id":"pubg-3850","label":"3.850 UC","amount":"3.850","price_cop":186900,"category":"uc","tag":"","icon_id":""},{"id":"pubg-8100","label":"8.100 UC","amount":"8.100","price_cop":373800,"category":"uc","tag":"","icon_id":""},{"id":"pubg-ep-50","label":"Elite Pass Lv. 1-50 (360 UC)","amount":"Elite Lv. 1-50","price_cop":22300,"category":"elite-pass","tag":"","icon_id":"icon-item-pubg-pass"},{"id":"pubg-ep-100","label":"Elite Pass Lv. 1-100 (720 UC)","amount":"Elite Lv. 1-100","price_cop":41100,"category":"elite-pass","tag":"Popular","icon_id":"icon-item-pubg-pass"},{"id":"pubg-ep-plus","label":"Elite Pass Plus Lv. 1-100 (1.920 UC)","amount":"Elite Plus","price_cop":100900,"category":"elite-pass","tag":"","icon_id":"icon-item-pubg-pass"}]},{"id":"marvel-rivals","name":"Marvel Rivals","short_name":"Marvel Rivals","tagline":"Celosía (Lattices) y Pases de Lujo directo a tu ID","badge":"Nuevo Hit","theme_color":"#a855f7","theme_secondary":"#ec4899","currency_name":"Celosía","currency_short":"Celosía","icon_id":"icon-game-marvel","cover_image":"assets/games/marvel-rivals.png","currency_icon_id":"icon-curr-lattice","delivery_type":"direct_uid","delivery_pill":"Recarga por ID","delivery_fields":{"uid_label":"ID de jugador (Marvel Rivals)","uid_placeholder":"Ej: 1094827563","uid_help":"Abre Marvel Rivals, entra a tu perfil en la esquina superior derecha y copia tu número de ID visible debajo de tu nombre.","uid_inputmode":"numeric"},"pin_tutorial":{},"categories":[{"id":"celosia","label":"Celosía (Lattices)","count":12},{"id":"pases","label":"Pases","count":2}],"package_count":14,"min_price_cop":3800,"packages":[{"id":"mr-105","label":"105 Celosía","amount":"105","price_cop":3800,"category":"celosia","tag":"","icon_id":""},{"id":"mr-525","label":"525 Celosía","amount":"525","price_cop":18400,"category":"celosia","tag":"","icon_id":""},{"id":"mr-1050","label":"1.050 Celosía","amount":"1.050","price_cop":36700,"category":"celosia","tag":"Popular","icon_id":""},{"id":"mr-1680","label":"1.680 Celosía","amount":"1.680","price_cop":58600,"category":"celosia","tag":"","icon_id":""},{"id":"mr-1995","label":"1.995 Celosía","amount":"1.995","price_cop":69500,"category":"celosia","tag":"","icon_id":""},{"id":"mr-2289","label":"2.289 Celosía","amount":"2.289","price_cop":73300,"category":"celosia","tag":"","icon_id":""},{"id":"mr-2394","label":"2.394 Celosía","amount":"2.394","price_cop":77000,"category":"celosia","tag":"","icon_id":""},{"id":"mr-2604","label":"2.604 Celosía","amount":"2.604","price_cop":84300,"category":"celosia","tag":"","icon_id":""},{"id":"mr-3024","label":"3.024 Celosía","amount":"3.024","price_cop":98800,"category":"celosia","tag":"","icon_id":""},{"id":"mr-3339","label":"3.339 Celosía","amount":"3.339","price_cop":110000,"category":"celosia","tag":"","icon_id":""},{"id":"mr-5964","label":"5.964 Celosía","amount":"5.964","price_cop":183200,"category":"celosia","tag":"","icon_id":""},{"id":"mr-12264","label":"12.264 Celosía","amount":"12.264","price_cop":366200,"category":"celosia","tag":"","icon_id":""},{"id":"mr-pase-lujo","label":"Pase de Lujo","amount":"Pase de Lujo","price_cop":38300,"category":"pases","tag":"Popular","icon_id":"icon-item-mr-pass"},{"id":"mr-pase-lujo-bono","label":"Pase de Lujo + Bono Extra","amount":"Lujo + Bono","price_cop":76700,"category":"pases","tag":"","icon_id":"icon-item-mr-pass"}]},{"id":"wild-rift","name":"League of Legends: Wild Rift","short_name":"Wild Rift","tagline":"Wild Cores con código PIN oficial de Riot Games","badge":"Riot Oficial","theme_color":"#06b6d4","theme_secondary":"#3b82f6","currency_name":"Wild Cores","currency_short":"WC","icon_id":"icon-game-wildrift","cover_image":"assets/games/wild-rift.png","currency_icon_id":"icon-curr-wc","delivery_type":"pin_code","delivery_pill":"Código PIN","delivery_fields":{},"pin_tutorial":{"badge":"Entrega por Código PIN Oficial (Sin contraseñas)","summary":"Recibes un código oficial de Riot Games por WhatsApp y lo canjeas directamente en el portal oficial de Riot para Wild Rift.","redeem_url":"https://shop.riotgames.com/es-mx/redeem/","redeem_url_label":"Abrir portal oficial de Riot","demo_code":"RIOT-WRFT-2026","steps":[{"title":"Abre el portal oficial de canje de Riot","detail":"Ingresa a shop.riotgames.com/es-mx/redeem e inicia sesión con tu cuenta de Riot Games vinculada a Wild Rift."},{"title":"Pega tu código PIN","detail":"Introduce el código digital que te entregamos por WhatsApp exactamente como aparece, sin espacios extra."},{"title":"Confirma y recibe tus Wild Cores","detail":"Haz clic en Canjear código. Al abrir Wild Rift verás tus Wild Cores listos en tu cuenta."}]},"categories":[{"id":"wild-cores","label":"Wild Cores","count":11}],"package_count":11,"min_price_cop":17500,"packages":[{"id":"wr-415","label":"415 Wild Cores","amount":"415","price_cop":17500,"category":"wild-cores","tag":"","icon_id":""},{"id":"wr-1000","label":"1.000 Wild Cores","amount":"1.000","price_cop":39500,"category":"wild-cores","tag":"Popular","icon_id":""},{"id":"wr-1415","label":"1.415 Wild Cores","amount":"1.415","price_cop":56500,"category":"wild-cores","tag":"","icon_id":""},{"id":"wr-1795","label":"1.795 Wild Cores","amount":"1.795","price_cop":68500,"category":"wild-cores","tag":"","icon_id":""},{"id":"wr-2000","label":"2.000 Wild Cores","amount":"2.000","price_cop":78500,"category":"wild-cores","tag":"","icon_id":""},{"id":"wr-3000","label":"3.000 Wild Cores","amount":"3.000","price_cop":117500,"category":"wild-cores","tag":"","icon_id":""},{"id":"wr-3635","label":"3.635 Wild Cores","amount":"3.635","price_cop":136000,"category":"wild-cores","tag":"","icon_id":""},{"id":"wr-4635","label":"4.635 Wild Cores","amount":"4.635","price_cop":175000,"category":"wild-cores","tag":"","icon_id":""},{"id":"wr-5630","label":"5.630 Wild Cores","amount":"5.630","price_cop":204000,"category":"wild-cores","tag":"","icon_id":""},{"id":"wr-6045","label":"6.045 Wild Cores","amount":"6.045","price_cop":221000,"category":"wild-cores","tag":"","icon_id":""},{"id":"wr-7965","label":"7.965 Wild Cores","amount":"7.965","price_cop":283000,"category":"wild-cores","tag":"","icon_id":""}]},{"id":"valorant","name":"Valorant","short_name":"Valorant","tagline":"Valorant Points (VP) con código PIN oficial sin tarjeta","badge":"Riot Oficial","theme_color":"#ff4655","theme_secondary":"#fb7185","currency_name":"VP","currency_short":"VP","icon_id":"icon-game-valorant","cover_image":"assets/games/valorant.png","currency_icon_id":"icon-curr-vp","delivery_type":"pin_code","delivery_pill":"Código PIN","delivery_fields":{},"pin_tutorial":{"badge":"Entrega por Código PIN Oficial (Sin contraseñas)","summary":"Te enviamos un código oficial de Valorant Points que canjeas directamente dentro del cliente de Valorant.","redeem_url":"https://shop.riotgames.com/es-mx/redeem/","redeem_url_label":"Portal web de canje Riot","demo_code":"RIOT-VALO-2026","steps":[{"title":"Abre la tienda dentro de Valorant","detail":"Inicia sesión en el cliente de Valorant y haz clic en el ícono de Valorant Points (VP) en la esquina superior derecha."},{"title":"Elige 'Tarjetas prepagas y códigos'","detail":"En los métodos de recarga selecciona la opción 'Tarjetas prepagas y códigos' (Prepaid Cards & Codes)."},{"title":"Ingresa el PIN y confirma","detail":"Pega el código oficial que recibiste por WhatsApp, haz clic en Enviar y tus VP se sumarán al instante."}]},"categories":[{"id":"vp","label":"Valorant Points (VP)","count":19}],"package_count":19,"min_price_cop":17500,"packages":[{"id":"val-460","label":"460 VP","amount":"460","price_cop":17500,"category":"vp","tag":"","icon_id":""},{"id":"val-920","label":"920 VP","amount":"920","price_cop":34500,"category":"vp","tag":"","icon_id":""},{"id":"val-1100","label":"1.100 VP","amount":"1.100","price_cop":39500,"category":"vp","tag":"","icon_id":""},{"id":"val-1380","label":"1.380 VP","amount":"1.380","price_cop":51500,"category":"vp","tag":"","icon_id":""},{"id":"val-1560","label":"1.560 VP","amount":"1.560","price_cop":56500,"category":"vp","tag":"","icon_id":""},{"id":"val-2050","label":"2.050 VP","amount":"2.050","price_cop":68500,"category":"vp","tag":"Popular","icon_id":""},{"id":"val-2200","label":"2.200 VP","amount":"2.200","price_cop":78500,"category":"vp","tag":"","icon_id":""},{"id":"val-2510","label":"2.510 VP","amount":"2.510","price_cop":85500,"category":"vp","tag":"","icon_id":""},{"id":"val-2660","label":"2.660 VP","amount":"2.660","price_cop":95500,"category":"vp","tag":"","icon_id":""},{"id":"val-3150","label":"3.150 VP","amount":"3.150","price_cop":107500,"category":"vp","tag":"","icon_id":""},{"id":"val-4575","label":"4.575 VP","amount":"4.575","price_cop":136000,"category":"vp","tag":"","icon_id":""},{"id":"val-5495","label":"5.495 VP","amount":"5.495","price_cop":170000,"category":"vp","tag":"","icon_id":""},{"id":"val-7125","label":"7.125 VP","amount":"7.125","price_cop":204000,"category":"vp","tag":"","icon_id":""},{"id":"val-9175","label":"9.175 VP","amount":"9.175","price_cop":271500,"category":"vp","tag":"","icon_id":""},{"id":"val-9325","label":"9.325 VP","amount":"9.325","price_cop":282000,"category":"vp","tag":"","icon_id":""},{"id":"val-10040","label":"10.040 VP","amount":"10.040","price_cop":283000,"category":"vp","tag":"Mejor valor","icon_id":""},{"id":"val-9635","label":"9.635 VP","amount":"9.635","price_cop":289000,"category":"vp","tag":"","icon_id":""},{"id":"val-10500","label":"10.500 VP","amount":"10.500","price_cop":300500,"category":"vp","tag":"","icon_id":""},{"id":"val-12800","label":"12.800 VP","amount":"12.800","price_cop":378000,"category":"vp","tag":"","icon_id":""}]},{"id":"league-of-legends","name":"League of Legends","short_name":"League of Legends","tagline":"Riot Points (RP) por código PIN oficial pagando en COP","badge":"Riot Oficial","theme_color":"#c89b3c","theme_secondary":"#0ac8b9","currency_name":"RP","currency_short":"RP","icon_id":"icon-game-lol","cover_image":"assets/games/league-of-legends.png","currency_icon_id":"icon-curr-rp","delivery_type":"pin_code","delivery_pill":"Código PIN","delivery_fields":{},"pin_tutorial":{"badge":"Entrega por Código PIN Oficial (Sin contraseñas)","summary":"Sin contraseñas ni tarjetas internacionales. Recibes tu código PIN oficial de RP y lo canjeas tú mismo en el cliente de LoL.","redeem_url":"https://shop.riotgames.com/es-mx/redeem/","redeem_url_label":"Portal web de canje Riot","demo_code":"RIOT-LOLP-2026","steps":[{"title":"Entra a la Tienda del cliente de LoL","detail":"Abre League of Legends en tu PC y haz clic en el ícono de la Tienda (monedas apiladas) en la barra superior."},{"title":"Abre 'Cuenta' → 'Canjear códigos'","detail":"Haz clic en el ícono de Cuenta (silueta con engranaje arriba a la derecha dentro de la tienda) y entra a 'Canjear códigos'."},{"title":"Pega tu código PIN y listo","detail":"Ingresa el código que te enviamos por WhatsApp, presiona Enviar y tus RP quedarán acreditados al instante."}]},"categories":[{"id":"rp","label":"Riot Points (RP)","count":12}],"package_count":12,"min_price_cop":17500,"packages":[{"id":"lol-555","label":"555 RP","amount":"555","price_cop":17500,"category":"rp","tag":"","icon_id":""},{"id":"lol-1100","label":"1.100 RP","amount":"1.100","price_cop":34500,"category":"rp","tag":"","icon_id":""},{"id":"lol-1330","label":"1.330 RP","amount":"1.330","price_cop":39500,"category":"rp","tag":"","icon_id":""},{"id":"lol-1655","label":"1.655 RP","amount":"1.655","price_cop":51500,"category":"rp","tag":"","icon_id":""},{"id":"lol-1885","label":"1.885 RP","amount":"1.885","price_cop":56500,"category":"rp","tag":"","icon_id":""},{"id":"lol-2365","label":"2.365 RP","amount":"2.365","price_cop":68500,"category":"rp","tag":"Popular","icon_id":""},{"id":"lol-2920","label":"2.920 RP","amount":"2.920","price_cop":85500,"category":"rp","tag":"","icon_id":""},{"id":"lol-3475","label":"3.475 RP","amount":"3.475","price_cop":102500,"category":"rp","tag":"","icon_id":""},{"id":"lol-4805","label":"4.805 RP","amount":"4.805","price_cop":136000,"category":"rp","tag":"","icon_id":""},{"id":"lol-7405","label":"7.405 RP","amount":"7.405","price_cop":204000,"category":"rp","tag":"","icon_id":""},{"id":"lol-10775","label":"10.775 RP","amount":"10.775","price_cop":283000,"category":"rp","tag":"","icon_id":""},{"id":"lol-14470","label":"14.470 RP","amount":"14.470","price_cop":389000,"category":"rp","tag":"","icon_id":""}]}]}</script>
+  <script src="app.js?v=8" defer></script>
+</body>
+</html>

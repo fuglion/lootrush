@@ -1,0 +1,14 @@
+# Entornos virtuales y cache de Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Archivos privados / notas internas
+*.csv
+notas_internas/
+
+# Archivos temporales del sistema operativo / editor
+.DS_Store
+Thumbs.db

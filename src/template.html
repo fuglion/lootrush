@@ -1,0 +1,1347 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ brand_name }} · Recargas Gamer al Instante en Colombia (COP)</title>
+  <meta name="description" content="Recarga Free Fire, Roblox, Mobile Legends, Blood Strike, PUBG Mobile, Marvel Rivals, Wild Rift, Valorant y League of Legends en Colombia (COP). Paga con Nequi, Bancolombia, Llave Bre-B o Binance Pay.">
+  <meta name="theme-color" content="#080f19">
+  <link rel="canonical" href="{{ site_url }}">
+
+  <!-- Open Graph / WhatsApp y redes -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:site_name" content="{{ brand_name }}">
+  <meta property="og:url" content="{{ site_url }}">
+  <meta property="og:title" content="{{ brand_name }} · Recargas Digitales Gamer en Colombia">
+  <meta property="og:description" content="Elige tu juego y paquete en COP, paga con Nequi, Bancolombia, Llave Bre-B o Binance Pay y recibe tu recarga o código PIN oficial al instante.">
+  <meta property="og:image" content="{{ site_url }}assets/logo-lootrush.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Store",
+    "name": "{{ brand_name }}",
+    "alternateName": "{{ brand_handle }}",
+    "url": "{{ site_url }}",
+    "logo": "{{ site_url }}assets/logo-lootrush.png",
+    "description": "Tienda colombiana de recargas digitales gamer en COP para Free Fire, Roblox, Mobile Legends, Blood Strike, PUBG Mobile, Marvel Rivals, Wild Rift, Valorant y League of Legends.",
+    "areaServed": "CO",
+    "currenciesAccepted": "COP"
+  }
+  </script>
+
+  <link rel="icon" type="image/png" href="assets/favicon.png?v=5">
+
+  <!-- Google Fonts con fallback local en styles.css -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css?v=8">
+</head>
+<body
+  data-active-game="{{ default_game.id }}"
+  style="--game-accent: {{ default_game.theme_color }}; --game-accent-2: {{ default_game.theme_secondary }};"
+>
+  <!-- Sprites SVG reutilizables (marca, juegos, monedas, pagos y UI) -->
+  <svg class="svg-sprites" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="grad-fox-brand" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#00d9ff"/>
+        <stop offset="50%" stop-color="#ffd24c"/>
+        <stop offset="100%" stop-color="#ff7b29"/>
+      </linearGradient>
+      <!-- Gradiente dorado exacto de BuxRush para Robux -->
+      <linearGradient id="grad-robux-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#fff099"/>
+        <stop offset="45%" stop-color="#ffd700"/>
+        <stop offset="100%" stop-color="#ff9900"/>
+      </linearGradient>
+      <!-- Gradiente Diamante Free Fire (cristal celeste brillante) -->
+      <linearGradient id="grad-ff-top" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#e8fdff"/>
+        <stop offset="55%" stop-color="#67e8f9"/>
+        <stop offset="100%" stop-color="#22d3ee"/>
+      </linearGradient>
+      <linearGradient id="grad-ff-body" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#38bdf8"/>
+        <stop offset="50%" stop-color="#0284c7"/>
+        <stop offset="100%" stop-color="#0369a1"/>
+      </linearGradient>
+      <!-- Gradiente Diamante Mobile Legends (zafiro electrico) -->
+      <linearGradient id="grad-mlbb" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#e0f2fe"/>
+        <stop offset="45%" stop-color="#38bdf8"/>
+        <stop offset="100%" stop-color="#1d4ed8"/>
+      </linearGradient>
+      <!-- Gradiente Oro Blood Strike / UC PUBG / Lattice -->
+      <linearGradient id="grad-gold-bar" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#fef08a"/>
+        <stop offset="45%" stop-color="#f59e0b"/>
+        <stop offset="100%" stop-color="#b45309"/>
+      </linearGradient>
+      <!-- Gradiente Wild Cores -->
+      <linearGradient id="grad-wc" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#a5f3fc"/>
+        <stop offset="50%" stop-color="#06b6d4"/>
+        <stop offset="100%" stop-color="#2563eb"/>
+      </linearGradient>
+      <!-- Gradiente Hextech RP -->
+      <linearGradient id="grad-rp-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#f8e3a1"/>
+        <stop offset="50%" stop-color="#c89b3c"/>
+        <stop offset="100%" stop-color="#785a28"/>
+      </linearGradient>
+      <!-- Gradiente oficial Bre-B (celeste -> menta -> verde neon) -->
+      <linearGradient id="grad-breb" x1="0%" y1="50%" x2="100%" y2="50%">
+        <stop offset="0%" stop-color="#3cc3ff"/>
+        <stop offset="50%" stop-color="#50e3b8"/>
+        <stop offset="100%" stop-color="#6df97a"/>
+      </linearGradient>
+    </defs>
+
+    <!-- Emblema fallback Zorro Gamer LootRush -->
+    <symbol id="icon-fox-emblem" viewBox="0 0 64 64">
+      <polygon points="32,3 57,17 57,47 32,61 7,47 7,17" fill="#091122" stroke="url(#grad-fox-brand)" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M18 18l8 8h12l8-8 3 16-17 18-17-18 3-16z" fill="#ff8a2b" fill-opacity="0.92" stroke="#ffd24c" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M23 33l9 13 9-13-4-3h-10l-4 3z" fill="#fff4e0"/>
+      <circle cx="26" cy="31" r="2.2" fill="#060913"/>
+      <circle cx="38" cy="31" r="2.2" fill="#060913"/>
+      <polygon points="32,37 29.5,34.5 34.5,34.5" fill="#060913"/>
+    </symbol>
+
+    <!-- Iconos de Juegos (100% vectoriales, escalables y Plug & Play) -->
+    <symbol id="icon-game-freefire" viewBox="0 0 32 32">
+      <path d="M16.5 3.5c2 4.3 6.5 6.8 6.5 13 0 5-3.4 9.5-7 11.5-3.9-2-7-6.2-7-11 0-3.2 1.6-6.2 3.8-8.2-.2 2.2.8 3.6 2 4.2-.6-3.4.3-6.6 1.7-9.5z" fill="currentColor" fill-opacity="0.22" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M16 14.5c1.5 2 2.8 3.6 2.8 6 0 2-1.2 3.6-2.8 4.5-1.6-.9-2.8-2.5-2.8-4.5 0-2.4 1.3-4 2.8-6z" fill="currentColor"/>
+    </symbol>
+
+    <symbol id="icon-game-roblox" viewBox="0 0 32 32">
+      <rect x="6" y="6" width="20" height="20" rx="3.2" transform="rotate(14 16 16)" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="2.3"/>
+      <rect x="13" y="13" width="6" height="6" rx="1" transform="rotate(14 16 16)" fill="currentColor"/>
+    </symbol>
+
+    <symbol id="icon-game-mlbb" viewBox="0 0 32 32">
+      <path d="M16 3.5L27 8.5v7.8c0 6-4.5 10.7-11 12.7-6.5-2-11-6.7-11-12.7V8.5L16 3.5z" fill="currentColor" fill-opacity="0.16" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M16 8.5l4.2 7.5L16 23.5 11.8 16 16 8.5z" fill="currentColor"/>
+    </symbol>
+
+    <symbol id="icon-game-bloodstrike" viewBox="0 0 32 32">
+      <circle cx="16" cy="16" r="10.5" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-width="2"/>
+      <circle cx="16" cy="16" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/>
+      <path d="M16 3v5M16 24v5M3 16h5M24 16h5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="icon-game-pubg" viewBox="0 0 32 32">
+      <path d="M7 17.5C7 10.8 11 6.5 16 6.5s9 4.3 9 11v4.5H7v-4.5z" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+      <rect x="9.5" y="13.5" width="13" height="4.8" rx="1.4" fill="currentColor"/>
+      <path d="M6 22h20" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="icon-game-marvel" viewBox="0 0 32 32">
+      <polygon points="16,3.5 27,10 27,22 16,28.5 5,22 5,10" fill="currentColor" fill-opacity="0.16" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M16 8.5l2.2 5.3 5.8.5-4.4 3.8 1.4 5.6-5-3-5 3 1.4-5.6-4.4-3.8 5.8-.5L16 8.5z" fill="currentColor"/>
+    </symbol>
+
+    <symbol id="icon-game-wildrift" viewBox="0 0 32 32">
+      <path d="M6 8l5.5 16h3L16 14l1.5 10h3L26 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="16" cy="7.5" r="2.2" fill="currentColor"/>
+    </symbol>
+
+    <symbol id="icon-game-valorant" viewBox="0 0 32 32">
+      <path d="M5.5 8.5L15 24h5.5L11 8.5H5.5z" fill="currentColor"/>
+      <path d="M26.5 8.5L19.5 19.5h5.2L26.5 16.5v-8z" fill="currentColor" fill-opacity="0.72"/>
+    </symbol>
+
+    <symbol id="icon-game-lol" viewBox="0 0 32 32">
+      <path d="M10.5 6.5h4.2v15.2h7.8V25.5h-12V6.5z" fill="currentColor"/>
+      <circle cx="16" cy="16" r="12" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="56 14"/>
+    </symbol>
+
+    <symbol id="icon-game-default" viewBox="0 0 32 32">
+      <rect x="4" y="9" width="24" height="14" rx="7" fill="currentColor" fill-opacity="0.16" stroke="currentColor" stroke-width="2"/>
+      <path d="M10.5 13.5v5M8 16h5" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
+      <circle cx="21" cy="14.5" r="1.4" fill="currentColor"/>
+      <circle cx="23.5" cy="17.5" r="1.4" fill="currentColor"/>
+    </symbol>
+
+    <!-- Iconos de Monedas Reales a Todo Color por Videojuego -->
+    <!-- 1. Free Fire: Diamante celeste brillante facetado -->
+    <symbol id="icon-curr-ff-diamond" viewBox="0 0 32 32">
+      <polygon points="8,5 24,5 30,12 16,28.5 2,12" fill="url(#grad-ff-body)" stroke="#a5f3fc" stroke-width="1.3" stroke-linejoin="round"/>
+      <polygon points="8,5 24,5 21,12 11,12" fill="url(#grad-ff-top)"/>
+      <polygon points="2,12 8,5 11,12" fill="#7dd3fc"/>
+      <polygon points="30,12 24,5 21,12" fill="#0ea5e9"/>
+      <polygon points="11,12 21,12 16,28.5" fill="#38bdf8"/>
+      <polygon points="2,12 11,12 16,28.5" fill="#0284c7" fill-opacity="0.88"/>
+      <polygon points="21,12 30,12 16,28.5" fill="#0369a1" fill-opacity="0.92"/>
+      <path d="M12.5 8.5l1.2 1.2 2.3-2.2" fill="none" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round"/>
+      <path d="M26 5.5l.8 1.8 1.8.8-1.8.8-.8 1.8-.8-1.8-1.8-.8 1.8-.8z" fill="#ffffff"/>
+    </symbol>
+
+    <!-- 2. Roblox: Moneda hexagonal dorada EXACTA de BuxRush -->
+    <symbol id="icon-curr-robux" viewBox="0 0 32 32">
+      <polygon points="16,2 28,9 28,23 16,30 4,23 4,9" fill="none" stroke="url(#grad-robux-gold)" stroke-width="2.6" stroke-linejoin="round"/>
+      <polygon points="16,6 24.5,11 24.5,21 16,26 7.5,21 7.5,11" fill="url(#grad-robux-gold)" fill-opacity="0.16" stroke="url(#grad-robux-gold)" stroke-width="1.4" stroke-linejoin="round"/>
+      <rect x="12.2" y="12.2" width="7.6" height="7.6" rx="1.6" fill="url(#grad-robux-gold)"/>
+    </symbol>
+
+    <!-- 3. Mobile Legends: Diamante zafiro electrico biselado -->
+    <symbol id="icon-curr-mlbb-diamond" viewBox="0 0 32 32">
+      <polygon points="16,2.5 28.5,11.5 16,29.5 3.5,11.5" fill="url(#grad-mlbb)" stroke="#bae6fd" stroke-width="1.4" stroke-linejoin="round"/>
+      <polygon points="16,2.5 22,11.5 16,16 10,11.5" fill="#e0f2fe" fill-opacity="0.9"/>
+      <polygon points="10,11.5 16,16 16,29.5 3.5,11.5" fill="#2563eb" fill-opacity="0.65"/>
+      <polygon points="22,11.5 28.5,11.5 16,29.5 16,16" fill="#1e3a8a" fill-opacity="0.72"/>
+      <polygon points="16,9 19,12.5 16,17.5 13,12.5" fill="#ffffff" fill-opacity="0.85"/>
+    </symbol>
+
+    <!-- 4. Blood Strike: Lingote / Oro tactico metalico -->
+    <symbol id="icon-curr-bs-gold" viewBox="0 0 32 32">
+      <polygon points="8,8 24,8 28.5,23.5 3.5,23.5" fill="url(#grad-gold-bar)" stroke="#fef08a" stroke-width="1.4" stroke-linejoin="round"/>
+      <polygon points="10.5,11 21.5,11 24,20.5 8,20.5" fill="#fef08a" fill-opacity="0.32" stroke="#fff7cc" stroke-width="1"/>
+      <path d="M11.5 13.5h9M10 17.5h12" stroke="#92400e" stroke-width="1.5" stroke-linecap="round" stroke-opacity="0.55"/>
+      <path d="M25.5 6l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z" fill="#fff7cc"/>
+    </symbol>
+
+    <!-- 5. PUBG Mobile: Moneda / Ficha dorada UC -->
+    <symbol id="icon-curr-uc" viewBox="0 0 32 32">
+      <rect x="3" y="6" width="26" height="20" rx="5" fill="url(#grad-gold-bar)" stroke="#fef08a" stroke-width="1.5"/>
+      <rect x="5.5" y="8.5" width="21" height="15" rx="3" fill="#451a03" fill-opacity="0.32" stroke="#fef08a" stroke-width="0.9" stroke-opacity="0.7"/>
+      <path d="M9.5 12.2v5.4a2.7 2.7 0 0 0 5.4 0v-5.4" fill="none" stroke="#fffbeb" stroke-width="2.3" stroke-linecap="round"/>
+      <path d="M22.5 13.4a3.5 3.5 0 1 0 0 5.2" fill="none" stroke="#fffbeb" stroke-width="2.3" stroke-linecap="round"/>
+    </symbol>
+
+    <!-- 6. Marvel Rivals: Celosia / Lattice dorado cosmico -->
+    <symbol id="icon-curr-lattice" viewBox="0 0 32 32">
+      <polygon points="16,2.5 29.5,16 16,29.5 2.5,16" fill="url(#grad-gold-bar)" stroke="#fef08a" stroke-width="1.5" stroke-linejoin="round"/>
+      <polygon points="16,7 25,16 16,25 7,16" fill="#fffbeb" fill-opacity="0.28" stroke="#fef3c7" stroke-width="1.2" stroke-linejoin="round"/>
+      <polygon points="16,11 21,16 16,21 11,16" fill="#fffbeb"/>
+    </symbol>
+
+    <!-- 7. Wild Rift: Wild Core cristal cian con marco dorado -->
+    <symbol id="icon-curr-wc" viewBox="0 0 32 32">
+      <polygon points="16,2.5 27,9.5 27,22.5 16,29.5 5,22.5 5,9.5" fill="#0b1f3a" stroke="url(#grad-rp-gold)" stroke-width="2" stroke-linejoin="round"/>
+      <polygon points="16,6 23,16 16,26 9,16" fill="url(#grad-wc)" stroke="#cffafe" stroke-width="1.1" stroke-linejoin="round"/>
+      <polygon points="16,10 19.5,16 16,22 12.5,16" fill="#ecfeff" fill-opacity="0.88"/>
+    </symbol>
+
+    <!-- 8. Valorant: Moneda VP coral-rojo con insignia V -->
+    <symbol id="icon-curr-vp" viewBox="0 0 32 32">
+      <circle cx="16" cy="16" r="13" fill="#0f1923" stroke="#ff4655" stroke-width="2.2"/>
+      <circle cx="16" cy="16" r="10.2" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1"/>
+      <path d="M8.8 11.2L14.8 21.5h3.7L12.6 11.2H8.8z" fill="#ff4655"/>
+      <path d="M23.2 11.2L18.4 19h3.4l1.4-2.3v-5.5z" fill="#ffffff"/>
+    </symbol>
+
+    <!-- 9. League of Legends: Moneda RP oro Hextech -->
+    <symbol id="icon-curr-rp" viewBox="0 0 32 32">
+      <circle cx="16" cy="16" r="13" fill="#0a2536" stroke="url(#grad-rp-gold)" stroke-width="2.4"/>
+      <circle cx="16" cy="16" r="9.6" fill="none" stroke="#0ac8b9" stroke-opacity="0.45" stroke-width="1.2"/>
+      <path d="M16 7.5l2.4 6.1 6.1 2.4-6.1 2.4-2.4 6.1-2.4-6.1-6.1-2.4 6.1-2.4z" fill="url(#grad-rp-gold)"/>
+      <circle cx="16" cy="16" r="2.2" fill="#fff7cc"/>
+    </symbol>
+
+    <!-- Fallback generico para juegos futuros Plug & Play -->
+    <symbol id="icon-curr-coin" viewBox="0 0 32 32">
+      <circle cx="16" cy="16" r="12" fill="url(#grad-robux-gold)" stroke="#fff099" stroke-width="1.6"/>
+      <circle cx="16" cy="16" r="6" fill="#fffbeb" fill-opacity="0.5"/>
+    </symbol>
+
+    <!-- Iconos especificos para Pases, Combos y Cofres por juego -->
+    <!-- Mobile Legends: Pase Semanal / Mensual (escudo zafiro con corona dorada) -->
+    <symbol id="icon-item-mlbb-pass" viewBox="0 0 32 32">
+      <path d="M16 3L27 7.5v8.2c0 6.4-4.5 11.1-11 13.3C9.5 26.8 5 22.1 5 15.7V7.5L16 3z" fill="url(#grad-mlbb)" stroke="#fde047" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M10 19.5l1.4-6.5 4.6 3 4.6-3 1.4 6.5H10z" fill="#fde047" stroke="#fffbeb" stroke-width="0.9" stroke-linejoin="round"/>
+      <circle cx="16" cy="10.2" r="1.5" fill="#fffbeb"/>
+    </symbol>
+
+    <!-- Mobile Legends: Combo Diamantes + Pase -->
+    <symbol id="icon-item-mlbb-combo" viewBox="0 0 32 32">
+      <path d="M19.5 4L28 7.5v6.8c0 5-3.4 8.7-8.5 10.5-5.1-1.8-8.5-5.5-8.5-10.5V7.5L19.5 4z" fill="url(#grad-gold-bar)" stroke="#fef08a" stroke-width="1.4" stroke-linejoin="round"/>
+      <path d="M15.5 15.5l1-4.5 3 2.2 3-2.2 1 4.5h-8z" fill="#fffbeb"/>
+      <polygon points="11.5,11 19,17 11.5,28.5 4,17" fill="url(#grad-mlbb)" stroke="#e0f2fe" stroke-width="1.4" stroke-linejoin="round"/>
+      <polygon points="11.5,11 15.2,17 11.5,20 7.8,17" fill="#ffffff" fill-opacity="0.72"/>
+    </symbol>
+
+    <!-- Blood Strike: Cofre / Boveda tactica carmesi y oro -->
+    <symbol id="icon-item-bs-chest" viewBox="0 0 32 32">
+      <rect x="4" y="9" width="24" height="17" rx="3.2" fill="#290a10" stroke="url(#grad-gold-bar)" stroke-width="1.9"/>
+      <path d="M4 15.5h24" stroke="#f59e0b" stroke-width="2.2"/>
+      <path d="M6.5 9l2.5-3.5h14L25.5 9" fill="#b91c1c" stroke="#fde047" stroke-width="1.5" stroke-linejoin="round"/>
+      <rect x="13" y="13.2" width="6" height="5.6" rx="1.2" fill="#fde047"/>
+      <circle cx="16" cy="16" r="1.2" fill="#7f1d1d"/>
+    </symbol>
+
+    <!-- Blood Strike: Pase de Batalla tactico carmesi/oro -->
+    <symbol id="icon-item-bs-pass" viewBox="0 0 32 32">
+      <polygon points="16,2.8 27.5,8.2 25.2,23.2 16,29.2 6.8,23.2 4.5,8.2" fill="#7f1d1d" stroke="url(#grad-gold-bar)" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M10.5 14.2L16 10l5.5 4.2M10.5 19L16 14.8 21.5 19" fill="none" stroke="#fef08a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <polygon points="16,20.2 17.4,22.8 20.2,23.1 18,24.9 18.6,27.5 16,26.1 13.4,27.5 14,24.9 11.8,23.1 14.6,22.8" fill="#fde047"/>
+    </symbol>
+
+    <!-- PUBG Mobile: Elite Pass / Royale Pass escudo alado dorado -->
+    <symbol id="icon-item-pubg-pass" viewBox="0 0 32 32">
+      <path d="M4.5 9.5l5.5 2 6-6 6 6 5.5-2-3.2 12.2L16 28.5l-8.3-6.8L4.5 9.5z" fill="url(#grad-gold-bar)" stroke="#fef08a" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M10 13.5l6-4.5 6 4.5-2 7-4 3.5-4-3.5-2-7z" fill="#1c1917" fill-opacity="0.72" stroke="#fde047" stroke-width="1"/>
+      <path d="M16 12.2l1.6 3.3 3.6.5-2.6 2.5.6 3.6-3.2-1.7-3.2 1.7.6-3.6-2.6-2.5 3.6-.5z" fill="#fde047"/>
+    </symbol>
+
+    <!-- Marvel Rivals: Pase de Lujo hexagonal cosmico -->
+    <symbol id="icon-item-mr-pass" viewBox="0 0 32 32">
+      <polygon points="16,2.5 27.5,9 27.5,23 16,29.5 4.5,23 4.5,9" fill="#3b0764" stroke="url(#grad-gold-bar)" stroke-width="2" stroke-linejoin="round"/>
+      <polygon points="16,6.5 23.5,11 23.5,21 16,25.5 8.5,21 8.5,11" fill="#a855f7" fill-opacity="0.32" stroke="#e879f9" stroke-width="1.1"/>
+      <path d="M16 9.5l2.1 4.6 5 .5-3.8 3.3 1.1 4.9-4.4-2.5-4.4 2.5 1.1-4.9-3.8-3.3 5-.5z" fill="#fde047"/>
+    </symbol>
+
+    <!-- Logos Mejorados y Fieles de los 4 Metodos de Pago en Colombia -->
+    <!-- Nequi: fondo purpura oscuro + N estilizada blanca + punto magenta oficial -->
+    <symbol id="icon-nequi" viewBox="0 0 32 32">
+      <rect x="2" y="2" width="28" height="28" rx="8" fill="#21002b" stroke="#da0081" stroke-width="1.8"/>
+      <path d="M10.5 22.5V10.5l11 12V10.5" fill="none" stroke="#ffffff" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="8.2" y="8.2" width="4.4" height="4.4" rx="1.1" fill="#da0081"/>
+    </symbol>
+
+    <!-- Bancolombia: estilo Mi Bancolombia (3 barras blancas inclinadas + cinta tricolor moderna) -->
+    <symbol id="icon-bancolombia" viewBox="0 0 32 32">
+      <rect x="2" y="2" width="28" height="28" rx="8" fill="#17181c" stroke="#fdda24" stroke-width="1.7"/>
+      <g transform="rotate(-14 17 15.5)">
+        <rect x="12.5" y="8.2" width="10.2" height="3.5" rx="1.1" fill="#ffffff"/>
+        <rect x="9.5" y="13.5" width="14.2" height="3.6" rx="1.1" fill="#ffffff"/>
+        <rect x="13.8" y="18.8" width="9.2" height="3.5" rx="1.1" fill="#ffffff"/>
+      </g>
+      <path d="M3.5 19.6c3.8 2.4 7.6 5.4 10.6 9.2" fill="none" stroke="#fdda24" stroke-width="2.1" stroke-linecap="round"/>
+      <path d="M3.5 22.3c2.3 1.5 4.4 3.3 6.2 5.4" fill="none" stroke="#9b5de5" stroke-width="2" stroke-linecap="round"/>
+      <path d="M9.6 26.2c1.1 1 2 2 2.8 3" fill="none" stroke="#00d290" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
+
+    <!-- Llave Bre-B: estilo oficial purpura + B con muesca y degradado celeste-verde -->
+    <symbol id="icon-breb" viewBox="0 0 32 32">
+      <rect x="2" y="2" width="28" height="28" rx="8" fill="#1e0548" stroke="url(#grad-breb)" stroke-width="1.8"/>
+      <path d="M7.5 8.8h6.7c3.1 0 5 1.5 5 3.8 0 1.5-.9 2.6-2.3 3.1 1.7.5 2.8 1.8 2.8 3.6 0 2.6-2.1 4.1-5.4 4.1H7.5l2.1-7.3L7.5 8.8zm4.8 5.6h1.9c1.2 0 1.9-.6 1.9-1.5s-.7-1.4-1.9-1.4h-2.5l.6 2.9zm-.2 6.2h2.2c1.4 0 2.2-.6 2.2-1.7 0-1-.8-1.6-2.2-1.6h-2.1l-.1 3.3z" fill="url(#grad-breb)"/>
+      <path d="M21 15.2h4.2l.8 1.1-.8 1.1H21v-2.2z" fill="url(#grad-breb)"/>
+    </symbol>
+
+    <!-- Binance Pay: diamante oficial dorado Binance (#F3BA2F) -->
+    <symbol id="icon-binance" viewBox="0 0 32 32">
+      <rect x="2" y="2" width="28" height="28" rx="8" fill="#181510" stroke="#f3ba2f" stroke-width="1.7"/>
+      <polygon points="16,6.5 21.8,12.3 19.4,14.7 16,11.3 12.6,14.7 10.2,12.3" fill="#f3ba2f"/>
+      <polygon points="16,25.5 21.8,19.7 19.4,17.3 16,20.7 12.6,17.3 10.2,19.7" fill="#f3ba2f"/>
+      <polygon points="16,13.4 18.6,16 16,18.6 13.4,16" fill="#f3ba2f"/>
+      <polygon points="8.4,13.6 10.8,16 8.4,18.4 6,16" fill="#f3ba2f"/>
+      <polygon points="23.6,13.6 26,16 23.6,18.4 21.2,16" fill="#f3ba2f"/>
+    </symbol>
+
+    <!-- Iconos UI y Confianza -->
+    <symbol id="icon-shield" viewBox="0 0 24 24">
+      <path d="M12 2.5l7.5 3v5.8c0 4.9-3.2 9.2-7.5 10.7-4.3-1.5-7.5-5.8-7.5-10.7V5.5l7.5-3z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+      <path d="M8.8 12.2l2.2 2.2 4.4-4.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="icon-no-pass" viewBox="0 0 24 24">
+      <rect x="5" y="10.5" width="14" height="10" rx="2.2" fill="none" stroke="currentColor" stroke-width="1.9"/>
+      <path d="M8.5 10.5V7.8a3.5 3.5 0 0 1 6.7-1.4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+      <circle cx="12" cy="15.5" r="1.4" fill="currentColor"/>
+    </symbol>
+
+    <symbol id="icon-bolt" viewBox="0 0 24 24">
+      <path d="M13.5 2.5L5.5 13h6l-1 8.5 8-10.5h-6l1-8.5z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="icon-lock" viewBox="0 0 24 24">
+      <rect x="5" y="10.5" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"/>
+      <path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="icon-pin" viewBox="0 0 24 24">
+      <rect x="3" y="5" width="18" height="14" rx="2.6" fill="none" stroke="currentColor" stroke-width="1.9"/>
+      <path d="M7.5 12h9M7.5 9h4M7.5 15h6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="icon-id" viewBox="0 0 24 24">
+      <rect x="3" y="4.5" width="18" height="15" rx="2.6" fill="none" stroke="currentColor" stroke-width="1.9"/>
+      <circle cx="9" cy="11" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M6.2 16c.6-1.4 1.6-2 2.8-2s2.2.6 2.8 2M14 10h4M14 14h3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="icon-search" viewBox="0 0 24 24">
+      <circle cx="10.8" cy="10.8" r="6.8" fill="none" stroke="currentColor" stroke-width="2"/>
+      <path d="M16 16l4.5 4.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="icon-close" viewBox="0 0 24 24">
+      <path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="icon-check" viewBox="0 0 24 24">
+      <path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="icon-copy" viewBox="0 0 24 24">
+      <rect x="9" y="9" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.9"/>
+      <path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3" fill="none" stroke="currentColor" stroke-width="1.9"/>
+    </symbol>
+
+    <symbol id="icon-external" viewBox="0 0 24 24">
+      <path d="M14 4h6v6M20 4l-9.5 9.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="icon-chevron" viewBox="0 0 24 24">
+      <path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="icon-info" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.9"/>
+      <path d="M12 11v5.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="12" cy="7.8" r="1.1" fill="currentColor"/>
+    </symbol>
+
+    <symbol id="icon-whatsapp" viewBox="0 0 24 24">
+      <path d="M20.5 11.7a8.5 8.5 0 0 1-12.6 7.5L3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 20.5 11.7z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+      <path d="M9.3 8.8c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.7 1.7c.1.3 0 .5-.1.7l-.5.6c-.1.1-.2.3-.1.5.4.8 1.2 1.6 2 2 .2.1.4 0 .5-.1l.6-.5c.2-.2.5-.2.7-.1l1.7.7c.3.1.4.3.4.5v.5c0 .3-.2.6-.5.8-.5.3-1.4.5-2.6.1-1.4-.5-3-1.7-4.1-3.3-.9-1.2-1.2-2.4-.9-3.2.1-.3.2-.6.4-.9z" fill="currentColor"/>
+    </symbol>
+
+    <symbol id="icon-empty" viewBox="0 0 48 48">
+      <circle cx="22" cy="22" r="14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-dasharray="5 4"/>
+      <path d="M32.5 32.5L42 42" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+      <path d="M17 17l10 10M27 17L17 27" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="icon-step-1" viewBox="0 0 28 28">
+      <rect x="4" y="5" width="20" height="18" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.9"/>
+      <path d="M9.5 14l2.8 2.8 6.2-6.3" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="icon-step-2" viewBox="0 0 28 28">
+      <path d="M22.5 13.5a8.5 8.5 0 0 1-12.5 7.5L5.5 22.3l1.3-4.1A8.5 8.5 0 1 1 22.5 13.5z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+      <path d="M10.5 13.5h7M10.5 10.5h4.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="icon-step-3" viewBox="0 0 28 28">
+      <polygon points="14,3.5 23,8.7 23,19.3 14,24.5 5,19.3 5,8.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+      <path d="M15.2 8.2L10.5 14.5h3.8l-.8 5.3 4.8-6.3h-3.8l.7-5.3z" fill="currentColor"/>
+    </symbol>
+  </svg>
+
+  <!-- Atmosfera gamer de fondo (particulas interactivas + cuadricula + halos reactivos) -->
+  <div class="bg-atmosphere" aria-hidden="true">
+    <canvas id="bg-particles" class="bg-particles"></canvas>
+    <div class="bg-grid"></div>
+    <div class="bg-halo bg-halo--primary"></div>
+    <div class="bg-halo bg-halo--secondary"></div>
+  </div>
+
+  <a class="skip-link" href="#juegos">Saltar al catálogo de juegos</a>
+
+  <!-- Navbar fija superior -->
+  <header class="navbar" id="top">
+    <div class="container navbar-inner">
+      <a href="#top" class="brand-link" aria-label="{{ brand_name }} Inicio">
+        <span class="brand-logo-wrap">
+          <img
+            src="assets/logo-lootrush.png?v=5"
+            alt="Logo oficial {{ brand_name }}"
+            class="brand-logo"
+            width="42"
+            height="42"
+            onerror="this.hidden=true;this.nextElementSibling.hidden=false;"
+          >
+          <span class="brand-logo-fallback" hidden aria-hidden="true">
+            <svg viewBox="0 0 64 64" width="40" height="40"><use href="#icon-fox-emblem"></use></svg>
+          </span>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Loot<span class="brand-name-accent">Rush</span></span>
+          <span class="brand-sub">RECARGAS DIGITALES</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#juegos" class="nav-link" data-nav-target="juegos">Juegos</a>
+        <a href="#paso-paquetes" class="nav-link" data-nav-target="paso-paquetes">Paquetes</a>
+        <a href="#pagos" class="nav-link" data-nav-target="pagos">Pagos</a>
+        <a href="#como-funciona" class="nav-link" data-nav-target="como-funciona">Cómo funciona</a>
+        <a href="#faq" class="nav-link" data-nav-target="faq">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero compacto orientado a conversion mobile-first -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>{{ total_games }} Juegos · {{ total_packages }} Paquetes en COP · Colombia</span>
+          </div>
+
+          <h1 class="hero-title" id="hero-title">
+            TUS RECARGAS GAMER <span class="hero-title-accent">AL INSTANTE</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Recarga <strong>Free Fire, Roblox, Mobile Legends, Blood Strike, PUBG, Marvel Rivals y Riot Games</strong> en pesos colombianos sin tarjeta internacional. Paga fácil con <strong>Nequi, Bancolombia, <span class="nowrap">Llave Bre&#8209;B</span> o <span class="nowrap">Binance Pay</span></strong>.
+          </p>
+
+          <ul class="trust-badges" aria-label="Garantías de {{ brand_name }}">
+            <li class="trust-badge">
+              <svg class="trust-icon" aria-hidden="true"><use href="#icon-shield"></use></svg>
+              <span>100% Seguro</span>
+            </li>
+            <li class="trust-badge">
+              <svg class="trust-icon" aria-hidden="true"><use href="#icon-no-pass"></use></svg>
+              <span>Sin Contraseñas</span>
+            </li>
+            <li class="trust-badge">
+              <svg class="trust-icon" aria-hidden="true"><use href="#icon-bolt"></use></svg>
+              <span>Entrega en Minutos</span>
+            </li>
+          </ul>
+
+          <div class="hero-actions">
+            <a href="#juegos" class="btn btn-primary btn-glow">
+              <span>Recargar ahora</span>
+              <svg class="btn-icon" aria-hidden="true"><use href="#icon-bolt"></use></svg>
+            </a>
+            <a
+              href="https://wa.me/{{ whatsapp_number }}?text=%C2%A1Hola%2C%20{{ brand_name }}!%20Tengo%20una%20duda%20antes%20de%20hacer%20mi%20recarga."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              <svg class="btn-icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+              <span>¿Dudas? WhatsApp</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-emblem-clean">
+            <img
+              src="assets/logo-lootrush.png?v=5"
+              alt="Zorro gamer oficial de {{ brand_name }}"
+              class="hero-logo-img"
+              width="340"
+              height="340"
+              onerror="this.hidden=true;this.nextElementSibling.hidden=false;"
+            >
+            <div class="hero-logo-fallback" hidden>
+              <svg class="hero-fallback-svg" viewBox="0 0 64 64" aria-hidden="true">
+                <use href="#icon-fox-emblem"></use>
+              </svg>
+              <span class="hero-fallback-label">LOOT RUSH</span>
+              <span class="hero-fallback-sub">RECARGAS DIGITALES</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selector Visual de Juegos -->
+    <section class="section games-section" id="juegos" aria-labelledby="games-title">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div>
+            <span class="section-kicker">Catálogo multijuego Colombia</span>
+            <h2 class="section-title" id="games-title">Elige tu juego</h2>
+            <p class="section-subtitle">
+              Free Fire viene listo por defecto. Toca cualquier otro título para cargar sus paquetes y su modo de entrega.
+            </p>
+          </div>
+
+          <div class="game-search-box">
+            <svg class="search-icon" aria-hidden="true"><use href="#icon-search"></use></svg>
+            <input
+              type="search"
+              id="game-search"
+              class="search-input"
+              placeholder="Buscar juego (ej: Roblox, Valorant)..."
+              autocomplete="off"
+              aria-label="Filtrar juegos por nombre"
+            >
+            <button
+              type="button"
+              id="game-search-clear"
+              class="search-clear"
+              aria-label="Limpiar búsqueda de juegos"
+              hidden
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-close"></use></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="games-selector" id="games-selector" role="tablist" aria-label="Juegos disponibles en {{ brand_name }}">
+          {% for game in games %}
+          <button
+            type="button"
+            class="game-card{% if game.id == default_game.id %} is-active{% endif %}{% if loop.index == 2 %} is-star-game{% endif %}"
+            role="tab"
+            aria-selected="{{ 'true' if game.id == default_game.id else 'false' }}"
+            data-game-id="{{ game.id }}"
+            data-game-search="{{ (game.name ~ ' ' ~ game.short_name ~ ' ' ~ game.currency_name ~ ' ' ~ game.badge) | lower }}"
+            style="--card-accent: {{ game.theme_color }}; --card-accent-2: {{ game.theme_secondary }};"
+          >
+            <span class="game-spotlight" aria-hidden="true"></span>
+            <span class="game-card-thumb" aria-hidden="true">
+              {% if game.cover_image %}
+              <img
+                src="{{ game.cover_image }}?v=3"
+                alt=""
+                class="game-thumb-img"
+                width="72"
+                height="72"
+                onerror="this.hidden=true;this.nextElementSibling.hidden=false;"
+              >
+              <span class="game-thumb-fallback" hidden>
+                <svg viewBox="0 0 32 32"><use href="#{{ game.icon_id }}"></use></svg>
+              </span>
+              {% else %}
+              <span class="game-thumb-fallback">
+                <svg viewBox="0 0 32 32"><use href="#{{ game.icon_id }}"></use></svg>
+              </span>
+              {% endif %}
+            </span>
+
+            <span class="game-card-body">
+              <span class="game-card-head">
+                <span class="game-card-name">{{ game.short_name }}</span>
+                {% if game.badge %}
+                <span class="game-card-badge">{{ game.badge }}</span>
+                {% endif %}
+              </span>
+              <span class="game-card-meta">
+                <span class="game-card-delivery">{{ game.delivery_pill }}</span>
+                <span class="game-card-count">{{ game.package_count }} paq.</span>
+              </span>
+            </span>
+          </button>
+          {% endfor %}
+        </div>
+
+        <p class="games-empty" id="games-empty" hidden>
+          No encontramos ese juego. Prueba borrando el filtro para ver los {{ total_games }} títulos disponibles.
+        </p>
+      </div>
+    </section>
+
+    <!-- Espacio de Compra Activo (3 Pasos dinamicos segun el juego) -->
+    <section class="section store-section" id="paso-paquetes" aria-labelledby="active-game-name">
+      <div class="container">
+        <!-- Banner dinamico del juego activo -->
+        <div class="active-game-banner" id="active-game-banner">
+          <div class="active-game-identity">
+            <span class="active-game-emblem" aria-hidden="true">
+              <img
+                src="{{ default_game.cover_image }}?v=3"
+                alt=""
+                class="active-game-cover-img"
+                id="active-game-cover"
+                width="68"
+                height="68"
+                {% if not default_game.cover_image %}hidden{% endif %}
+                onerror="this.hidden=true;document.getElementById('active-game-icon').hidden=false;"
+              >
+              <svg viewBox="0 0 32 32" id="active-game-icon" {% if default_game.cover_image %}hidden{% endif %}>
+                <use href="#{{ default_game.icon_id }}"></use>
+              </svg>
+            </span>
+            <div>
+              <div class="active-game-pills">
+                <span class="active-pill active-pill--accent" id="active-game-badge">{{ default_game.badge }}</span>
+                <span class="active-pill active-pill--delivery" id="active-game-delivery-pill">{{ default_game.delivery_pill }}</span>
+              </div>
+              <h2 class="active-game-title" id="active-game-name">{{ default_game.name }}</h2>
+              <p class="active-game-tagline" id="active-game-tagline">{{ default_game.tagline }}</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- PASO 1: Subcategorias, buscador y grilla de paquetes -->
+        <div class="checkout-card" id="step-1-packages">
+          <div class="checkout-step-head">
+            <span class="step-badge" id="step-badge-1">Paso 1</span>
+            <div>
+              <h3 class="checkout-step-title">Elige tu paquete en COP</h3>
+              <p class="checkout-step-sub" id="packages-subtitle">
+                Toca el paquete de {{ default_game.currency_name }} que deseas recargar.
+              </p>
+            </div>
+          </div>
+
+          <div class="catalog-controls">
+            <div class="filter-tabs" id="category-tabs" role="tablist" aria-label="Categorías de paquetes">
+              {% if default_game.categories | length > 1 %}
+              <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-filter="todos">
+                Todos <span class="tab-count">{{ default_game.package_count }}</span>
+              </button>
+              {% endif %}
+              {% for cat in default_game.categories %}
+              <button
+                type="button"
+                class="filter-tab{% if default_game.categories | length == 1 %} is-active{% endif %}"
+                role="tab"
+                aria-selected="{{ 'true' if default_game.categories | length == 1 else 'false' }}"
+                data-filter="{{ cat.id }}"
+              >
+                {{ cat.label }} <span class="tab-count">{{ cat.count }}</span>
+              </button>
+              {% endfor %}
+            </div>
+
+            <div class="search-box">
+              <svg class="search-icon" aria-hidden="true"><use href="#icon-search"></use></svg>
+              <input
+                type="search"
+                id="package-search"
+                class="search-input"
+                placeholder="Buscar paquete o precio..."
+                autocomplete="off"
+                aria-label="Buscar paquete del juego activo"
+              >
+              <button
+                type="button"
+                id="package-search-clear"
+                class="search-clear"
+                aria-label="Limpiar búsqueda de paquetes"
+                hidden
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-close"></use></svg>
+              </button>
+            </div>
+          </div>
+
+          <p class="catalog-live-status" id="catalog-live-status" aria-live="polite" aria-atomic="true">
+            Mostrando {{ default_game.package_count }} paquetes de {{ default_game.name }}
+          </p>
+
+          <div class="packages-grid" id="packages-grid">
+            {% for pkg in default_game.packages %}
+            <button
+              type="button"
+              class="package-card{% if pkg.tag %} is-featured{% endif %}"
+              data-package-id="{{ pkg.id }}"
+              aria-pressed="false"
+            >
+              <span class="card-spotlight" aria-hidden="true"></span>
+              {% if pkg.tag %}
+              <span class="badge-featured">★ {{ pkg.tag }}</span>
+              {% endif %}
+              <span class="badge-selected" aria-hidden="true">✓ Elegido</span>
+
+              <span class="package-amount">
+                <svg class="coin-icon" aria-hidden="true"><use href="#{{ default_game.currency_icon_id }}"></use></svg>
+                <span class="package-label">{{ pkg.label }}</span>
+              </span>
+
+              <span class="package-divider" aria-hidden="true"></span>
+
+              <span class="package-price">
+                <span class="price-symbol">$</span>
+                <span class="price-amount">{{ pkg.price_cop | formato_miles }}</span>
+                <span class="price-currency">COP</span>
+              </span>
+
+              <span class="package-action-hint">Toca para elegir</span>
+            </button>
+            {% endfor %}
+          </div>
+
+          <div class="empty-state" id="packages-empty" hidden>
+            <div class="empty-state-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><use href="#icon-empty"></use></svg>
+            </div>
+            <h4 class="empty-state-title">Sin coincidencias</h4>
+            <p class="empty-state-text">Prueba con otra cantidad o limpia el filtro para ver todos los paquetes de este juego.</p>
+            <button type="button" class="btn btn-primary btn-sm" id="packages-reset-btn">
+              Ver todos los paquetes
+            </button>
+          </div>
+        </div>
+
+        <!-- PASO 2: Formulario Dinamico de Entrega (direct_uid | direct_uid_zone | pin_code) -->
+        <div class="checkout-card" id="step-2-delivery">
+          <div class="checkout-step-head">
+            <span class="step-badge" id="step-badge-2">Paso 2</span>
+            <div class="checkout-step-head-body">
+              <h3 class="checkout-step-title" id="delivery-step-title">Datos de entrega</h3>
+              <p class="checkout-step-sub" id="delivery-step-sub">
+                Ingresa tu ID de jugador correctamente. Nunca pedimos contraseñas.
+              </p>
+            </div>
+            <span class="saved-id-chip" id="saved-id-chip" hidden>✓ ID guardado</span>
+          </div>
+
+          <!-- Modo A: 1 campo (direct_uid) -->
+          <div class="delivery-panel" id="delivery-direct-uid">
+            <div class="field-group">
+              <label class="field-label" for="input-uid" id="label-uid">
+                {{ default_game.delivery_fields.uid_label }} <span class="req-mark">*</span>
+              </label>
+              <div class="field-input-wrap">
+                <svg class="field-icon" aria-hidden="true"><use href="#icon-id"></use></svg>
+                <input
+                  type="text"
+                  id="input-uid"
+                  class="field-input"
+                  placeholder="{{ default_game.delivery_fields.uid_placeholder }}"
+                  inputmode="{{ default_game.delivery_fields.uid_inputmode | default('text') }}"
+                  autocomplete="off"
+                  spellcheck="false"
+                >
+              </div>
+              <p class="field-error" id="error-uid" role="alert" hidden></p>
+              <p class="field-help" id="help-uid">
+                <svg class="help-icon" aria-hidden="true"><use href="#icon-info"></use></svg>
+                <span>{{ default_game.delivery_fields.uid_help }}</span>
+              </p>
+            </div>
+          </div>
+
+          <!-- Modo B: 2 campos (direct_uid_zone — Mobile Legends) -->
+          <div class="delivery-panel" id="delivery-direct-uid-zone" hidden>
+            <div class="field-row-2">
+              <div class="field-group">
+                <label class="field-label" for="input-zone-uid" id="label-zone-uid">
+                  User ID <span class="req-mark">*</span>
+                </label>
+                <div class="field-input-wrap">
+                  <svg class="field-icon" aria-hidden="true"><use href="#icon-id"></use></svg>
+                  <input
+                    type="text"
+                    id="input-zone-uid"
+                    class="field-input"
+                    placeholder="Ej: 123456789"
+                    inputmode="numeric"
+                    autocomplete="off"
+                    spellcheck="false"
+                  >
+                </div>
+                <p class="field-error" id="error-zone-uid" role="alert" hidden></p>
+              </div>
+
+              <div class="field-group">
+                <label class="field-label" for="input-zone-server" id="label-zone-server">
+                  Server ID <span class="req-mark">*</span>
+                </label>
+                <div class="field-input-wrap">
+                  <svg class="field-icon" aria-hidden="true"><use href="#icon-bolt"></use></svg>
+                  <input
+                    type="text"
+                    id="input-zone-server"
+                    class="field-input"
+                    placeholder="Ej: 5234"
+                    inputmode="numeric"
+                    autocomplete="off"
+                    spellcheck="false"
+                  >
+                </div>
+                <p class="field-error" id="error-zone-server" role="alert" hidden></p>
+              </div>
+            </div>
+            <p class="field-help" id="help-zone">
+              <svg class="help-icon" aria-hidden="true"><use href="#icon-info"></use></svg>
+              <span></span>
+            </p>
+          </div>
+
+          <!-- Modo C: Codigo PIN Oficial (pin_code — Roblox, Wild Rift, Valorant, LoL) -->
+          <div class="delivery-panel" id="delivery-pin-code" hidden>
+            <div class="pin-delivery-card">
+              <div class="pin-delivery-left">
+                <span class="pin-official-badge" id="pin-badge-text">
+                  <svg class="pin-badge-icon" aria-hidden="true"><use href="#icon-shield"></use></svg>
+                  <span>Entrega por Código PIN Oficial (Sin contraseñas)</span>
+                </span>
+                <p class="pin-delivery-summary" id="pin-summary-text"></p>
+              </div>
+              <div class="pin-delivery-actions">
+                <button type="button" class="btn btn-primary btn-sm" id="open-tutorial-btn">
+                  <svg class="btn-icon" aria-hidden="true"><use href="#icon-pin"></use></svg>
+                  <span>Ver tutorial de canje</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PASO 3: Metodos de Pago en Colombia -->
+        <div class="checkout-card is-step-done" id="pagos">
+          <div class="checkout-step-head">
+            <span class="step-badge is-done" id="step-badge-3">Paso 3 ✓</span>
+            <div>
+              <h3 class="checkout-step-title">Elige tu método de pago</h3>
+              <p class="checkout-step-sub">
+                Tu elección se guarda automáticamente y aparece lista en tu mensaje de WhatsApp.
+              </p>
+            </div>
+          </div>
+
+          <div class="payments-grid" id="payments-grid" role="radiogroup" aria-label="Métodos de pago en Colombia">
+            {% for metodo in payment_methods %}
+            <button
+              type="button"
+              class="payment-card{% if metodo.default %} is-selected{% endif %}"
+              role="radio"
+              aria-checked="{{ 'true' if metodo.default else 'false' }}"
+              data-payment-id="{{ metodo.id }}"
+              style="--payment-accent: {{ metodo.accent }};"
+            >
+              <span class="payment-icon-wrap" aria-hidden="true">
+                <svg class="payment-icon"><use href="#{{ metodo.icon_id }}"></use></svg>
+              </span>
+              <span class="payment-info">
+                <span class="payment-name">{{ metodo.name }}</span>
+                <span class="payment-desc">{{ metodo.description }}</span>
+              </span>
+              <span class="payment-check" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><use href="#icon-check"></use></svg>
+              </span>
+            </button>
+            {% endfor %}
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Como Funciona (3 Pasos) -->
+    <section class="section how-section" id="como-funciona" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Rápido, seguro y sin fricción</span>
+          <h2 class="section-title" id="how-title">¿Cómo funciona {{ brand_name }}?</h2>
+          <p class="section-subtitle">
+            Tres pasos simples para recibir tus recargas directas o códigos PIN oficiales en Colombia.
+          </p>
+        </div>
+
+        <ol class="steps-grid">
+          <li class="step-card">
+            <span class="step-number" aria-hidden="true">01</span>
+            <span class="step-icon-wrap" aria-hidden="true">
+              <svg class="step-icon"><use href="#icon-step-1"></use></svg>
+            </span>
+            <h3 class="step-title">1. Elige juego y paquete</h3>
+            <p class="step-desc">
+              Selecciona tu título favorito, elige el paquete en COP y completa tu ID de jugador (si es recarga directa) o continúa directo si es Código PIN.
+            </p>
+          </li>
+
+          <li class="step-card">
+            <span class="step-number" aria-hidden="true">02</span>
+            <span class="step-icon-wrap" aria-hidden="true">
+              <svg class="step-icon"><use href="#icon-step-2"></use></svg>
+            </span>
+            <h3 class="step-title">2. Confirma y paga por WhatsApp</h3>
+            <p class="step-desc">
+              Envía tu pedido prellenado a nuestro WhatsApp oficial ({{ whatsapp_display }}) y paga con Nequi, Bancolombia, <span class="nowrap">Llave Bre&#8209;B</span> o <span class="nowrap">Binance Pay</span>.
+            </p>
+          </li>
+
+          <li class="step-card">
+            <span class="step-number" aria-hidden="true">03</span>
+            <span class="step-icon-wrap" aria-hidden="true">
+              <svg class="step-icon"><use href="#icon-step-3"></use></svg>
+            </span>
+            <h3 class="step-title">3. Recibe en minutos</h3>
+            <p class="step-desc">
+              Validamos tu comprobante y acreditamos tus monedas directo a tu ID o te entregamos tu Código PIN oficial listo para canjear.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Preguntas Frecuentes -->
+    <section class="section faq-section" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Resuelve tus dudas</span>
+          <h2 class="section-title" id="faq-title">Preguntas frecuentes</h2>
+        </div>
+
+        <div class="faq-list" id="faq-list">
+          {% for item in faq_items %}
+          <article class="faq-item">
+            <h3 class="faq-heading">
+              <button
+                type="button"
+                class="faq-trigger"
+                aria-expanded="false"
+                aria-controls="{{ item.id }}-panel"
+                id="{{ item.id }}-trigger"
+              >
+                <span>{{ item.question }}</span>
+                <svg class="accordion-chevron" aria-hidden="true"><use href="#icon-chevron"></use></svg>
+              </button>
+            </h3>
+            <div
+              class="faq-panel"
+              id="{{ item.id }}-panel"
+              role="region"
+              aria-labelledby="{{ item.id }}-trigger"
+              hidden
+            >
+              <p class="faq-answer">{{ item.answer }}</p>
+            </div>
+          </article>
+          {% endfor %}
+        </div>
+
+        <!-- Soporte rapido por WhatsApp -->
+        <div class="support-banner">
+          <div class="support-banner-text">
+            <strong>¿Tienes otra duda o buscas un paquete especial?</strong>
+            <span>Atención directa en Colombia por WhatsApp ({{ whatsapp_display }}).</span>
+          </div>
+          <a
+            href="https://wa.me/{{ whatsapp_number }}?text=%C2%A1Hola%2C%20{{ brand_name }}!%20Tengo%20una%20consulta%20sobre%20las%20recargas."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-whatsapp btn-sm"
+          >
+            <svg class="btn-icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+            <span>Consultar por WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#top" class="footer-handle">{{ brand_handle }}</a>
+        <p class="footer-tagline">Tienda multijuego de recargas digitales en COP · Colombia</p>
+      </div>
+
+      <nav class="footer-links" aria-label="Enlaces rápidos">
+        <a href="#top">Inicio</a>
+        <a href="#juegos">Juegos</a>
+        <a href="#pagos">Pagos</a>
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <p class="footer-disclaimer">
+        Servicio independiente de recargas digitales. {{ brand_name }} no está afiliado, respaldado ni patrocinado oficialmente por los desarrolladores o editoriales de los videojuegos listados. Todas las marcas pertenecen a sus respectivos propietarios.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Barra inferior flotante de pedido (estilo BuxRush) -->
+  <aside class="sticky-bar" id="sticky-bar" aria-label="Resumen de pedido seleccionado" aria-hidden="true">
+    <div class="container sticky-bar-inner">
+      <div class="sticky-summary">
+        <span class="sticky-coin" aria-hidden="true">
+          <svg viewBox="0 0 28 28" id="sticky-coin-icon"><use href="#{{ default_game.currency_icon_id }}"></use></svg>
+        </span>
+        <div class="sticky-details">
+          <div class="sticky-main-line">
+            <span class="sticky-game-chip" id="sticky-game">{{ default_game.short_name }}</span>
+            <strong id="sticky-package">—</strong>
+            <span class="sticky-sep" aria-hidden="true">·</span>
+            <span class="sticky-total" id="sticky-price">$0 COP</span>
+          </div>
+          <div class="sticky-sub-line">
+            <span>Pago:</span>
+            <span class="sticky-payment-pill" id="sticky-payment">Nequi</span>
+            <span class="sticky-delivery-status" id="sticky-delivery-status"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="sticky-actions">
+        <button
+          type="button"
+          class="sticky-clear-btn"
+          id="sticky-clear-btn"
+          aria-label="Quitar paquete seleccionado"
+          title="Quitar selección"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-close"></use></svg>
+        </button>
+
+        <button type="button" class="btn btn-whatsapp" id="sticky-order-btn">
+          <svg class="btn-icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+          <span>Pedir por WhatsApp</span>
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Modal de Confirmacion y Vista Previa del Pedido (estilo BuxRush) -->
+  <div
+    class="modal-backdrop"
+    id="order-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-dialog" role="document">
+      <div class="modal-header">
+        <div>
+          <span class="modal-kicker">Confirmar pedido · {{ brand_name }}</span>
+          <h2 class="modal-title" id="modal-title">Tu pedido está listo</h2>
+          <p class="modal-subtitle" id="modal-package-summary">Free Fire · 110 Diamantes · $4.500 COP</p>
+        </div>
+        <button
+          type="button"
+          class="modal-close-btn"
+          id="modal-close-btn"
+          aria-label="Cerrar confirmación de pedido"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-close"></use></svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-payment-section">
+          <span class="modal-label">Método de pago:</span>
+          <div class="modal-payment-pills" id="modal-payment-pills" role="radiogroup" aria-label="Cambiar método de pago">
+            {% for metodo in payment_methods %}
+            <button
+              type="button"
+              class="modal-pay-pill{% if metodo.default %} is-selected{% endif %}"
+              role="radio"
+              aria-checked="{{ 'true' if metodo.default else 'false' }}"
+              data-modal-payment-id="{{ metodo.id }}"
+              style="--payment-accent: {{ metodo.accent }};"
+            >
+              <svg class="modal-pay-icon" aria-hidden="true"><use href="#{{ metodo.icon_id }}"></use></svg>
+              <span>{{ metodo.name }}</span>
+            </button>
+            {% endfor %}
+          </div>
+        </div>
+
+        <div class="chat-preview-box">
+          <div class="chat-preview-header">
+            <span class="chat-dot" aria-hidden="true"></span>
+            <span>Mensaje listo para WhatsApp ({{ whatsapp_display }})</span>
+          </div>
+          <pre class="chat-preview-text" id="modal-message-preview"></pre>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" id="modal-copy-btn">
+          <svg class="btn-icon" aria-hidden="true"><use href="#icon-copy"></use></svg>
+          <span id="modal-copy-label">Copiar mensaje</span>
+        </button>
+        <a
+          href="#"
+          class="btn btn-whatsapp btn-glow-wa"
+          id="modal-whatsapp-link"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg class="btn-icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+          <span>Enviar por WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Interactivo de Tutorial de Canje (Simulador BuxRush para Roblox + Guia Riot) -->
+  <div
+    class="modal-backdrop"
+    id="tutorial-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="tutorial-modal-title"
+    hidden
+  >
+    <div class="modal-dialog modal-dialog--tutorial" role="document">
+      <div class="modal-header">
+        <div>
+          <span class="modal-kicker" id="tutorial-modal-kicker">Guía oficial de canje · Sin contraseñas</span>
+          <h2 class="modal-title" id="tutorial-modal-title">Cómo canjear tu código PIN</h2>
+          <p class="modal-subtitle" id="tutorial-modal-subtitle"></p>
+        </div>
+        <button
+          type="button"
+          class="modal-close-btn"
+          id="tutorial-close-btn"
+          aria-label="Cerrar tutorial de canje"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-close"></use></svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <!-- Vista A: Guia paso a paso generica (Riot Games y futuros juegos PIN) -->
+        <div id="tutorial-generic-view">
+          <ol class="tutorial-steps" id="tutorial-steps-list"></ol>
+
+          <div class="tutorial-demo-box">
+            <span class="tutorial-demo-label">Ejemplo de código PIN que recibirás por WhatsApp:</span>
+            <div class="tutorial-demo-chip">
+              <code id="tutorial-demo-code">RIOT-VALO-2026</code>
+              <span class="tutorial-demo-pill">100% Oficial</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Vista B: Simulador interactivo oficial de Roblox heredado de BuxRush -->
+        <div class="redeem-sim" id="tutorial-roblox-sim" hidden>
+          <div class="sim-stepper" role="tablist" aria-label="Pasos del simulador de canje Roblox">
+            <button type="button" class="sim-step-pill is-active" role="tab" aria-selected="true" data-sim-goto="1">
+              <span class="sim-step-num">1</span> Sitio oficial
+            </button>
+            <button type="button" class="sim-step-pill" role="tab" aria-selected="false" data-sim-goto="2">
+              <span class="sim-step-num">2</span> Ingresa el pin
+            </button>
+            <button type="button" class="sim-step-pill" role="tab" aria-selected="false" data-sim-goto="3">
+              <span class="sim-step-num">3</span> Saldo acreditado
+            </button>
+          </div>
+
+          <div class="sim-stage">
+            <!-- Paso 1 -->
+            <div class="sim-screen is-active" data-sim-screen="1">
+              <div class="sim-browser">
+                <div class="sim-browser-bar">
+                  <span class="sim-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+                  <a href="https://www.roblox.com/es/redeem" target="_blank" rel="noopener noreferrer" class="sim-url-bar">
+                    <svg class="sim-lock-icon" aria-hidden="true"><use href="#icon-lock"></use></svg>
+                    <span>https://www.roblox.com/es/redeem</span>
+                    <svg class="sim-url-ext" aria-hidden="true"><use href="#icon-external"></use></svg>
+                  </a>
+                </div>
+                <div class="sim-browser-body sim-browser-body--roblox">
+                  <div class="rbx-mock">
+                    <div class="rbx-topbar" aria-hidden="true">
+                      <span class="rbx-logo">ROBLOX</span>
+                      <span class="rbx-user-chip">
+                        <span class="rbx-avatar"></span>
+                        <span>@tu_usuario</span>
+                      </span>
+                    </div>
+                    <div class="rbx-main">
+                      <span class="rbx-step-tag">Paso 1 · Entra con tu propia cuenta</span>
+                      <h4 class="rbx-title">Canjear códigos de Roblox</h4>
+                      <p class="rbx-sub">
+                        Inicia sesión en la web oficial de Roblox. Verás exactamente esta pantalla lista para ingresar tu código PIN.
+                      </p>
+                      <div class="rbx-actions-row">
+                        <a href="https://www.roblox.com/es/redeem" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                          <span>Abrir roblox.com/es/redeem</span>
+                          <svg class="btn-icon" aria-hidden="true"><use href="#icon-external"></use></svg>
+                        </a>
+                        <button type="button" class="btn btn-secondary btn-sm rbx-btn-dark" id="sim-next-to-2">
+                          Ver Paso 2 →
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Paso 2 -->
+            <div class="sim-screen" data-sim-screen="2" hidden>
+              <div class="sim-browser">
+                <div class="sim-browser-bar">
+                  <span class="sim-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+                  <a href="https://www.roblox.com/es/redeem" target="_blank" rel="noopener noreferrer" class="sim-url-bar">
+                    <svg class="sim-lock-icon" aria-hidden="true"><use href="#icon-lock"></use></svg>
+                    <span>https://www.roblox.com/es/redeem</span>
+                    <svg class="sim-url-ext" aria-hidden="true"><use href="#icon-external"></use></svg>
+                  </a>
+                </div>
+                <div class="sim-browser-body sim-browser-body--roblox">
+                  <div class="rbx-mock">
+                    <div class="rbx-topbar" aria-hidden="true">
+                      <span class="rbx-logo">ROBLOX</span>
+                      <span class="rbx-user-chip">
+                        <span class="rbx-avatar"></span>
+                        <span>@tu_usuario</span>
+                      </span>
+                    </div>
+                    <div class="rbx-main">
+                      <h4 class="rbx-title">Canjear códigos de Roblox</h4>
+                      <p class="rbx-sub">Ingresa tu tarjeta de regalo o código PIN a continuación:</p>
+                      <label class="rbx-field-label" for="sim-code-input">Código</label>
+                      <div class="sim-redeem-form--rbx">
+                        <input
+                          type="text"
+                          id="sim-code-input"
+                          class="sim-code-input--rbx"
+                          placeholder="Escribe o pega tu pin aquí"
+                          readonly
+                          aria-label="Campo simulado de código de Roblox"
+                        >
+                        <button type="button" class="sim-redeem-btn--rbx" id="sim-redeem-btn">
+                          Canjear
+                        </button>
+                      </div>
+                      <div class="rbx-actions-row">
+                        <button type="button" class="btn btn-primary btn-sm" id="sim-demo-btn">
+                          <svg class="btn-icon" aria-hidden="true"><use href="#icon-bolt"></use></svg>
+                          <span>Probar código demo</span>
+                        </button>
+                        <a href="https://www.roblox.com/es/redeem" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm rbx-btn-dark">
+                          <span>Ir a Roblox real</span>
+                          <svg class="btn-icon" aria-hidden="true"><use href="#icon-external"></use></svg>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Paso 3 -->
+            <div class="sim-screen" data-sim-screen="3" hidden>
+              <div class="sim-success-card">
+                <div class="sim-success-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><use href="#icon-check"></use></svg>
+                </div>
+                <h4 class="sim-success-title">¡Saldo acreditado al instante!</h4>
+                <p class="sim-screen-text">
+                  Así de fácil se canjea tu pin en la web oficial de Roblox. Cuando recibas tu código por WhatsApp, solo entra al enlace oficial y pégalo ahí.
+                </p>
+                <div class="sim-success-actions">
+                  <a href="https://www.roblox.com/es/redeem" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                    <span>Ir a roblox.com/es/redeem</span>
+                    <svg class="btn-icon" aria-hidden="true"><use href="#icon-external"></use></svg>
+                  </a>
+                  <button type="button" class="btn btn-secondary btn-sm" id="sim-replay-btn">
+                    Repetir demo
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-footer" id="tutorial-modal-footer">
+        <button type="button" class="btn btn-secondary" id="tutorial-ok-btn">Entendido</button>
+        <a
+          href="#"
+          class="btn btn-primary btn-glow"
+          id="tutorial-official-link"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span id="tutorial-official-label">Ir al sitio oficial</span>
+          <svg class="btn-icon" aria-hidden="true"><use href="#icon-external"></use></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contenedor de toasts neones -->
+  <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="false"></div>
+
+  <!-- Configuracion publica inyectada por build.py (funciona offline, local y GitHub Pages) -->
+  <script id="lootrush-config" type="application/json">{{ config_json | safe }}</script>
+  <script src="app.js?v=8" defer></script>
+</body>
+</html>
